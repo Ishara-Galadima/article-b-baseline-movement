@@ -1,0 +1,5 @@
+2026-12-26 11:04 UTC: protocol and code locked; started
+2026-12-26 11:07 UTC: list created once; not opened
+2026-12-26 12:22 UTC: scores locked
+2026-12-26 12:23 UTC: list opened, evaluation run once
+2026-12-26 12:25 UTC: r4.2 and r5.2 scored (descriptive); cert_eval.py was written after the lock and before any score was read

@@ -1,0 +1,14 @@
+# Attack carried out through the whole detector (exploratory; written 29 December 2026 before any of its results)
+Why: the worst-case analysis places the reference by hand and leaves the classifier and autoencoder scores as they are. Here the insider really prepares, and all three scores are computed again.
+Data: stress set, eight cohorts, 320 main insiders. The list is open, so this is exploratory. Seeds, rules and settings unchanged. The insider cannot act before day 150.
+Attack: on every active day from day 150 to the day before the first malicious day, the insider raises all five daily counts to at least (current reference + 1 starting SD), the fastest movement that the clipped step allows. Counts already higher are left. The extra activity is on the usual computer in working hours. Misuse days are not changed.
+Two attacks: L = the insider follows the reference of CGR (limit 1 SD); N = the insider follows the reference of CGR without a limit.
+Rules scored on each: Frozen, CGR, CGR without limit, moving average 0.1 with fixed SD, moving average 0.02 with fixed SD and limit 1 SD is NOT run (not in the archived cells).
+Reported: share of malicious days found with 20 reviews; the same without attack (archived scores); reference shift in starting SDs at the first malicious day; days of preparation; share of insiders reviewed at least once during preparation. 99% two-level bootstrap.
+Expectations written now: (1) under attack N CGR finds more than CGR without limit; (2) for the reference score ALONE, CGR under both attacks is not below the certified value of worst.py (this must hold by proof; a failure means an error); (3) for the complete detector the certified value may be broken, because it assumes that the other two scores do not change. Reported whatever it shows.
+
+## Changed after the first two cohorts were read (29 December 2026)
+In the attacked files all 40 insiders of a cohort prepare at the same time and take places on the list from each other, so even the frozen reference lost 10 points. The certificate concerns one insider while everybody else is unchanged. Main analysis from now on: ONE insider prepares at a time; everybody else keeps the scores of the file without attack; ranks and the list of the day are computed again for each insider and day (single.py). The first analysis (all together) is still reported.
+
+## Correction of the security curve (29 December 2026)
+cert.py first set all insiders of a cohort to their lower bound at the same time. They then took fewer places from each other than Proposition 2 assumes, which made the certified share of the complete detector slightly too high (31.9% instead of 31.0% at L = 1, K = 20). It now lowers one insider at a time, like single.py. The certified values in single.py were always calculated this way.

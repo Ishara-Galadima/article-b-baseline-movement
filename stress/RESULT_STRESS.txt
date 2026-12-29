@@ -1,0 +1,12 @@
+{'criterion': 1, 'what': 'strong poisoning', 'a': 'CGR', 'b': 'CGR, no limit', 'diff': 5.232409161292499, 'lo99': np.float64(0.9825280239482925), 'hi99': np.float64(10.997545791136128), 'met': True}
+{'criterion': 2, 'what': 'role reviews, % of the version without limit', 'a': 'CGR', 'b': 'CGR, no limit', 'diff': np.float64(14.788226848528357), 'lo99': np.float64(6.819454414931803), 'hi99': np.float64(24.249999999999975), 'met': False}
+{'criterion': 3, 'what': 'strong poisoning', 'a': 'CGR', 'b': 'MA 0.1', 'diff': 7.337969926323293, 'lo99': np.float64(1.6932083464085745), 'hi99': np.float64(13.746764267378504), 'met': True}
+{'criterion': 3, 'what': 'strong poisoning', 'a': 'CGR', 'b': 'MA 0.02', 'diff': 7.036554514027454, 'lo99': np.float64(1.7669477006994183), 'hi99': np.float64(12.88490166582479), 'met': True}
+{'criterion': 4, 'what': 'strong poisoning', 'a': 'CGR', 'b': 'MA 0.1, fixed SD', 'diff': -0.1542221765246212, 'lo99': np.float64(-3.220919195788231), 'hi99': np.float64(3.0174909338746394), 'met': False}
+{'criterion': 4, 'what': 'strong poisoning', 'a': 'CGR', 'b': 'MA 0.02, fixed SD', 'diff': 1.8373561249769959, 'lo99': np.float64(-0.9868819651095518), 'hi99': np.float64(5.221639579198378), 'met': False}
+{'criterion': 5, 'what': 'role reviews, % of frozen', 'a': 'CGR', 'b': 'Frozen', 'diff': np.float64(-9.178689083267068), 'lo99': np.float64(-13.353430648642506), 'hi99': np.float64(-5.61731795978645), 'met': True}
+{'criterion': 6, 'what': 'main', 'a': 'CGR', 'b': 'Frozen', 'diff': 1.2203586936157114, 'lo99': np.float64(0.3904106834814413), 'hi99': np.float64(2.248506748896954), 'met': True}
+{'criterion': 7, 'what': 'main', 'a': 'CGR', 'b': 'MA 0.1, fixed SD', 'diff': 1.5530733718504606, 'lo99': np.float64(-0.8943821647893357), 'hi99': np.float64(3.8657834662998996), 'met': False}
+{'criterion': 7, 'what': 'main', 'a': 'CGR', 'b': 'MA 0.02, fixed SD', 'diff': -0.4413378772407911, 'lo99': np.float64(-1.8422926827673505), 'hi99': np.float64(0.7430262288475163), 'met': False}
+{'criterion': 8, 'what': 'strong poisoning', 'a': 'CGR', 'b': 'Frozen', 'diff': -1.852374044262072, 'lo99': np.float64(-3.617372010968463), 'hi99': np.float64(-0.44747278521021167), 'met': False}
+MET PER CRITERION {1: True, 2: False, 3: True, 4: False, 5: True, 6: True, 7: False, 8: False}

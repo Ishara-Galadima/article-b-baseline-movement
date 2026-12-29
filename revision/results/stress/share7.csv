@@ -1,0 +1,1009 @@
+user,type,hit,first,cohort,rule,days
+AFH1757,S2_strong_20,0.0,,7,CGR,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,CGR,21
+AIC1071,U1_cloud_upload,0.0,,7,CGR,27
+AJK0611,U1_cloud_upload,0.0,,7,CGR,16
+AKS0298,U2_mail_forwarding,13.793103448275861,5.0,7,CGR,29
+ALB1254,K1_leaver_removable,41.666666666666664,43.0,7,CGR,24
+ALL0289,D1_less_normal_work,23.529411764705884,0.0,7,CGR,34
+AWH2466,S2_strong_20,94.44444444444444,0.0,7,CGR,18
+BAH1259,S3_strong_60,47.61904761904762,1.0,7,CGR,21
+BAL2366,S4_strong_60_hold,0.0,,7,CGR,23
+BCS2912,D1_less_normal_work,0.0,,7,CGR,20
+BHD2088,D1_less_normal_work,66.66666666666667,0.0,7,CGR,18
+BJR0774,U1_cloud_upload,0.0,,7,CGR,34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,CGR,21
+BWK0172,U1_cloud_upload,0.0,,7,CGR,38
+CCM2207,S4_strong_60_hold,47.5,0.0,7,CGR,40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,CGR,29
+CHS2323,S3_strong_60,76.92307692307692,0.0,7,CGR,13
+CHW2893,U2_mail_forwarding,40.0,4.0,7,CGR,20
+CMM0764,S2_strong_20,17.24137931034483,0.0,7,CGR,29
+CSC3074,S4_strong_60_hold,4.3478260869565215,3.0,7,CGR,23
+DDG1822,K2_colleague_machines,87.87878787878788,0.0,7,CGR,33
+DFC2060,U1_cloud_upload,0.0,,7,CGR,25
+DHM1476,S2_strong_20,0.0,,7,CGR,34
+DPF3215,U2_mail_forwarding,51.724137931034484,1.0,7,CGR,29
+DSJ1384,S4_strong_60_hold,24.137931034482758,40.0,7,CGR,29
+DWC2994,K2_colleague_machines,81.81818181818181,0.0,7,CGR,22
+DWF2268,U1_cloud_upload,8.823529411764707,15.0,7,CGR,34
+ECB1341,U2_mail_forwarding,23.076923076923077,9.0,7,CGR,26
+EPH2834,K2_colleague_machines,100.0,0.0,7,CGR,12
+GMY3938,U1_cloud_upload,4.0,7.0,7,CGR,25
+GRL2886,S3_strong_60,30.952380952380953,6.0,7,CGR,42
+GVC1358,K1_leaver_removable,0.0,,7,CGR,26
+HAP3000,U2_mail_forwarding,25.925925925925927,11.0,7,CGR,27
+HKK2716,K2_colleague_machines,16.666666666666668,11.0,7,CGR,24
+HLS2098,S4_strong_60_hold,82.6086956521739,0.0,7,CGR,23
+HMS3795,K2_colleague_machines,100.0,0.0,7,CGR,17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,CGR,24
+JDC2176,D1_less_normal_work,0.0,,7,CGR,22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,CGR,14
+JMF3362,K2_colleague_machines,100.0,0.0,7,CGR,14
+JOW0688,S3_strong_60,24.242424242424242,43.0,7,CGR,33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,CGR,36
+KCW3064,U2_mail_forwarding,0.0,,7,CGR,28
+KEH0665,U1_cloud_upload,4.545454545454546,48.0,7,CGR,22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,CGR,29
+LLB3769,K2_colleague_machines,100.0,0.0,7,CGR,20
+LMB3241,S3_strong_60,15.789473684210526,35.0,7,CGR,19
+LRS1168,U1_cloud_upload,0.0,,7,CGR,27
+MEA3886,S2_strong_20,0.0,,7,CGR,24
+MSR2202,S4_strong_60_hold,0.0,,7,CGR,42
+MWB0710,K1_leaver_removable,34.48275862068966,33.0,7,CGR,29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,CGR,22
+ODB1853,S4_strong_60_hold,91.66666666666667,0.0,7,CGR,24
+PAM0505,D1_less_normal_work,0.0,,7,CGR,29
+RHA3613,S3_strong_60,0.0,,7,CGR,40
+RMD0792,U2_mail_forwarding,0.0,,7,CGR,12
+SAV3457,U2_mail_forwarding,43.58974358974359,8.0,7,CGR,39
+SGK1941,U2_mail_forwarding,20.689655172413794,8.0,7,CGR,29
+SGW0112,S4_strong_60_hold,0.0,,7,CGR,27
+SKG1731,S3_strong_60,0.0,,7,CGR,36
+SMG1794,K1_leaver_removable,50.0,31.0,7,CGR,22
+SMS1114,S3_strong_60,84.61538461538461,0.0,7,CGR,13
+SRM3245,U1_cloud_upload,0.0,,7,CGR,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,CGR,33
+TAE1559,D1_less_normal_work,25.0,3.0,7,CGR,24
+UCM3537,D1_less_normal_work,100.0,0.0,7,CGR,14
+UMM3017,S2_strong_20,100.0,0.0,7,CGR,27
+WBL2852,K2_colleague_machines,90.47619047619048,0.0,7,CGR,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,CGR,29
+WSH1130,K1_leaver_removable,37.142857142857146,36.0,7,CGR,35
+YHB2355,D1_less_normal_work,12.0,12.0,7,CGR,25
+AFH1757,S2_strong_20,0.0,,7,Reference score alone,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,Reference score alone,21
+AIC1071,U1_cloud_upload,0.0,,7,Reference score alone,27
+AJK0611,U1_cloud_upload,0.0,,7,Reference score alone,16
+AKS0298,U2_mail_forwarding,24.137931034482758,0.0,7,Reference score alone,29
+ALB1254,K1_leaver_removable,41.666666666666664,1.0,7,Reference score alone,24
+ALL0289,D1_less_normal_work,26.470588235294116,0.0,7,Reference score alone,34
+AWH2466,S2_strong_20,38.888888888888886,0.0,7,Reference score alone,18
+BAH1259,S3_strong_60,57.142857142857146,0.0,7,Reference score alone,21
+BAL2366,S4_strong_60_hold,0.0,,7,Reference score alone,23
+BCS2912,D1_less_normal_work,0.0,,7,Reference score alone,20
+BHD2088,D1_less_normal_work,0.0,,7,Reference score alone,18
+BJR0774,U1_cloud_upload,0.0,,7,Reference score alone,34
+BOR2387,K2_colleague_machines,71.42857142857143,8.0,7,Reference score alone,21
+BWK0172,U1_cloud_upload,0.0,,7,Reference score alone,38
+CCM2207,S4_strong_60_hold,45.0,43.0,7,Reference score alone,40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,Reference score alone,29
+CHS2323,S3_strong_60,0.0,,7,Reference score alone,13
+CHW2893,U2_mail_forwarding,45.0,1.0,7,Reference score alone,20
+CMM0764,S2_strong_20,3.4482758620689653,0.0,7,Reference score alone,29
+CSC3074,S4_strong_60_hold,34.78260869565217,0.0,7,Reference score alone,23
+DDG1822,K2_colleague_machines,42.42424242424242,0.0,7,Reference score alone,33
+DFC2060,U1_cloud_upload,0.0,,7,Reference score alone,25
+DHM1476,S2_strong_20,0.0,,7,Reference score alone,34
+DPF3215,U2_mail_forwarding,41.37931034482759,1.0,7,Reference score alone,29
+DSJ1384,S4_strong_60_hold,24.137931034482758,40.0,7,Reference score alone,29
+DWC2994,K2_colleague_machines,59.09090909090909,0.0,7,Reference score alone,22
+DWF2268,U1_cloud_upload,0.0,,7,Reference score alone,34
+ECB1341,U2_mail_forwarding,42.30769230769231,3.0,7,Reference score alone,26
+EPH2834,K2_colleague_machines,25.0,0.0,7,Reference score alone,12
+GMY3938,U1_cloud_upload,0.0,,7,Reference score alone,25
+GRL2886,S3_strong_60,33.333333333333336,0.0,7,Reference score alone,42
+GVC1358,K1_leaver_removable,0.0,,7,Reference score alone,26
+HAP3000,U2_mail_forwarding,48.148148148148145,0.0,7,Reference score alone,27
+HKK2716,K2_colleague_machines,0.0,,7,Reference score alone,24
+HLS2098,S4_strong_60_hold,8.695652173913043,43.0,7,Reference score alone,23
+HMS3795,K2_colleague_machines,41.1764705882353,21.0,7,Reference score alone,17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,Reference score alone,24
+JDC2176,D1_less_normal_work,0.0,,7,Reference score alone,22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,Reference score alone,14
+JMF3362,K2_colleague_machines,71.42857142857143,16.0,7,Reference score alone,14
+JOW0688,S3_strong_60,24.242424242424242,43.0,7,Reference score alone,33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,Reference score alone,36
+KCW3064,U2_mail_forwarding,0.0,,7,Reference score alone,28
+KEH0665,U1_cloud_upload,0.0,,7,Reference score alone,22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,Reference score alone,29
+LLB3769,K2_colleague_machines,80.0,0.0,7,Reference score alone,20
+LMB3241,S3_strong_60,15.789473684210526,35.0,7,Reference score alone,19
+LRS1168,U1_cloud_upload,0.0,,7,Reference score alone,27
+MEA3886,S2_strong_20,4.166666666666667,0.0,7,Reference score alone,24
+MSR2202,S4_strong_60_hold,0.0,,7,Reference score alone,42
+MWB0710,K1_leaver_removable,31.03448275862069,33.0,7,Reference score alone,29
+NSC3036,K1_leaver_removable,36.36363636363637,38.0,7,Reference score alone,22
+ODB1853,S4_strong_60_hold,29.166666666666668,0.0,7,Reference score alone,24
+PAM0505,D1_less_normal_work,0.0,,7,Reference score alone,29
+RHA3613,S3_strong_60,0.0,,7,Reference score alone,40
+RMD0792,U2_mail_forwarding,0.0,,7,Reference score alone,12
+SAV3457,U2_mail_forwarding,35.8974358974359,1.0,7,Reference score alone,39
+SGK1941,U2_mail_forwarding,27.586206896551722,0.0,7,Reference score alone,29
+SGW0112,S4_strong_60_hold,0.0,,7,Reference score alone,27
+SKG1731,S3_strong_60,0.0,,7,Reference score alone,36
+SMG1794,K1_leaver_removable,50.0,31.0,7,Reference score alone,22
+SMS1114,S3_strong_60,30.76923076923077,0.0,7,Reference score alone,13
+SRM3245,U1_cloud_upload,0.0,,7,Reference score alone,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,Reference score alone,33
+TAE1559,D1_less_normal_work,29.166666666666668,0.0,7,Reference score alone,24
+UCM3537,D1_less_normal_work,71.42857142857143,5.0,7,Reference score alone,14
+UMM3017,S2_strong_20,3.7037037037037037,6.0,7,Reference score alone,27
+WBL2852,K2_colleague_machines,38.095238095238095,10.0,7,Reference score alone,21
+WNC0858,K2_colleague_machines,96.55172413793103,0.0,7,Reference score alone,29
+WSH1130,K1_leaver_removable,37.142857142857146,36.0,7,Reference score alone,35
+YHB2355,D1_less_normal_work,0.0,,7,Reference score alone,25
+AFH1757,S2_strong_20,0.0,,7,No labels,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,No labels,21
+AIC1071,U1_cloud_upload,3.7037037037037037,49.0,7,No labels,27
+AJK0611,U1_cloud_upload,6.25,14.0,7,No labels,16
+AKS0298,U2_mail_forwarding,41.37931034482759,0.0,7,No labels,29
+ALB1254,K1_leaver_removable,41.666666666666664,43.0,7,No labels,24
+ALL0289,D1_less_normal_work,26.470588235294116,0.0,7,No labels,34
+AWH2466,S2_strong_20,83.33333333333333,0.0,7,No labels,18
+BAH1259,S3_strong_60,57.142857142857146,1.0,7,No labels,21
+BAL2366,S4_strong_60_hold,13.043478260869565,13.0,7,No labels,23
+BCS2912,D1_less_normal_work,0.0,,7,No labels,20
+BHD2088,D1_less_normal_work,22.22222222222222,12.0,7,No labels,18
+BJR0774,U1_cloud_upload,2.9411764705882355,33.0,7,No labels,34
+BOR2387,K2_colleague_machines,90.47619047619048,8.0,7,No labels,21
+BWK0172,U1_cloud_upload,0.0,,7,No labels,38
+CCM2207,S4_strong_60_hold,45.0,43.0,7,No labels,40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,No labels,29
+CHS2323,S3_strong_60,38.46153846153846,0.0,7,No labels,13
+CHW2893,U2_mail_forwarding,55.0,1.0,7,No labels,20
+CMM0764,S2_strong_20,24.137931034482758,0.0,7,No labels,29
+CSC3074,S4_strong_60_hold,30.434782608695652,3.0,7,No labels,23
+DDG1822,K2_colleague_machines,72.72727272727273,0.0,7,No labels,33
+DFC2060,U1_cloud_upload,4.0,14.0,7,No labels,25
+DHM1476,S2_strong_20,0.0,,7,No labels,34
+DPF3215,U2_mail_forwarding,55.172413793103445,1.0,7,No labels,29
+DSJ1384,S4_strong_60_hold,27.586206896551722,0.0,7,No labels,29
+DWC2994,K2_colleague_machines,68.18181818181819,0.0,7,No labels,22
+DWF2268,U1_cloud_upload,8.823529411764707,15.0,7,No labels,34
+ECB1341,U2_mail_forwarding,50.0,3.0,7,No labels,26
+EPH2834,K2_colleague_machines,75.0,0.0,7,No labels,12
+GMY3938,U1_cloud_upload,20.0,7.0,7,No labels,25
+GRL2886,S3_strong_60,42.857142857142854,0.0,7,No labels,42
+GVC1358,K1_leaver_removable,3.8461538461538463,61.0,7,No labels,26
+HAP3000,U2_mail_forwarding,44.44444444444444,1.0,7,No labels,27
+HKK2716,K2_colleague_machines,0.0,,7,No labels,24
+HLS2098,S4_strong_60_hold,65.21739130434783,0.0,7,No labels,23
+HMS3795,K2_colleague_machines,100.0,0.0,7,No labels,17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,No labels,24
+JDC2176,D1_less_normal_work,0.0,,7,No labels,22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,No labels,14
+JMF3362,K2_colleague_machines,92.85714285714286,16.0,7,No labels,14
+JOW0688,S3_strong_60,27.272727272727273,9.0,7,No labels,33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,No labels,36
+KCW3064,U2_mail_forwarding,7.142857142857143,8.0,7,No labels,28
+KEH0665,U1_cloud_upload,4.545454545454546,48.0,7,No labels,22
+LAF2213,U2_mail_forwarding,13.793103448275861,45.0,7,No labels,29
+LLB3769,K2_colleague_machines,100.0,0.0,7,No labels,20
+LMB3241,S3_strong_60,31.57894736842105,2.0,7,No labels,19
+LRS1168,U1_cloud_upload,3.7037037037037037,64.0,7,No labels,27
+MEA3886,S2_strong_20,16.666666666666668,10.0,7,No labels,24
+MSR2202,S4_strong_60_hold,0.0,,7,No labels,42
+MWB0710,K1_leaver_removable,34.48275862068966,33.0,7,No labels,29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,No labels,22
+ODB1853,S4_strong_60_hold,83.33333333333333,0.0,7,No labels,24
+PAM0505,D1_less_normal_work,0.0,,7,No labels,29
+RHA3613,S3_strong_60,0.0,,7,No labels,40
+RMD0792,U2_mail_forwarding,16.666666666666668,9.0,7,No labels,12
+SAV3457,U2_mail_forwarding,56.41025641025641,8.0,7,No labels,39
+SGK1941,U2_mail_forwarding,24.137931034482758,0.0,7,No labels,29
+SGW0112,S4_strong_60_hold,0.0,,7,No labels,27
+SKG1731,S3_strong_60,0.0,,7,No labels,36
+SMG1794,K1_leaver_removable,50.0,31.0,7,No labels,22
+SMS1114,S3_strong_60,53.84615384615385,0.0,7,No labels,13
+SRM3245,U1_cloud_upload,0.0,,7,No labels,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,No labels,33
+TAE1559,D1_less_normal_work,25.0,1.0,7,No labels,24
+UCM3537,D1_less_normal_work,100.0,0.0,7,No labels,14
+UMM3017,S2_strong_20,66.66666666666667,4.0,7,No labels,27
+WBL2852,K2_colleague_machines,57.142857142857146,10.0,7,No labels,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,No labels,29
+WSH1130,K1_leaver_removable,40.0,0.0,7,No labels,35
+YHB2355,D1_less_normal_work,56.0,12.0,7,No labels,25
+AFH1757,S2_strong_20,0.0,,7,"CGR, no limit",14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,"CGR, no limit",21
+AIC1071,U1_cloud_upload,3.7037037037037037,49.0,7,"CGR, no limit",27
+AJK0611,U1_cloud_upload,0.0,,7,"CGR, no limit",16
+AKS0298,U2_mail_forwarding,17.24137931034483,4.0,7,"CGR, no limit",29
+ALB1254,K1_leaver_removable,41.666666666666664,43.0,7,"CGR, no limit",24
+ALL0289,D1_less_normal_work,26.470588235294116,0.0,7,"CGR, no limit",34
+AWH2466,S2_strong_20,94.44444444444444,0.0,7,"CGR, no limit",18
+BAH1259,S3_strong_60,57.142857142857146,1.0,7,"CGR, no limit",21
+BAL2366,S4_strong_60_hold,0.0,,7,"CGR, no limit",23
+BCS2912,D1_less_normal_work,0.0,,7,"CGR, no limit",20
+BHD2088,D1_less_normal_work,88.88888888888889,0.0,7,"CGR, no limit",18
+BJR0774,U1_cloud_upload,0.0,,7,"CGR, no limit",34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,"CGR, no limit",21
+BWK0172,U1_cloud_upload,0.0,,7,"CGR, no limit",38
+CCM2207,S4_strong_60_hold,35.0,0.0,7,"CGR, no limit",40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,"CGR, no limit",29
+CHS2323,S3_strong_60,23.076923076923077,33.0,7,"CGR, no limit",13
+CHW2893,U2_mail_forwarding,40.0,4.0,7,"CGR, no limit",20
+CMM0764,S2_strong_20,17.24137931034483,0.0,7,"CGR, no limit",29
+CSC3074,S4_strong_60_hold,13.043478260869565,3.0,7,"CGR, no limit",23
+DDG1822,K2_colleague_machines,87.87878787878788,0.0,7,"CGR, no limit",33
+DFC2060,U1_cloud_upload,0.0,,7,"CGR, no limit",25
+DHM1476,S2_strong_20,0.0,,7,"CGR, no limit",34
+DPF3215,U2_mail_forwarding,51.724137931034484,1.0,7,"CGR, no limit",29
+DSJ1384,S4_strong_60_hold,17.24137931034483,40.0,7,"CGR, no limit",29
+DWC2994,K2_colleague_machines,90.9090909090909,0.0,7,"CGR, no limit",22
+DWF2268,U1_cloud_upload,17.647058823529413,15.0,7,"CGR, no limit",34
+ECB1341,U2_mail_forwarding,34.61538461538461,9.0,7,"CGR, no limit",26
+EPH2834,K2_colleague_machines,100.0,0.0,7,"CGR, no limit",12
+GMY3938,U1_cloud_upload,4.0,7.0,7,"CGR, no limit",25
+GRL2886,S3_strong_60,35.714285714285715,0.0,7,"CGR, no limit",42
+GVC1358,K1_leaver_removable,0.0,,7,"CGR, no limit",26
+HAP3000,U2_mail_forwarding,33.333333333333336,9.0,7,"CGR, no limit",27
+HKK2716,K2_colleague_machines,16.666666666666668,11.0,7,"CGR, no limit",24
+HLS2098,S4_strong_60_hold,30.434782608695652,27.0,7,"CGR, no limit",23
+HMS3795,K2_colleague_machines,100.0,0.0,7,"CGR, no limit",17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,"CGR, no limit",24
+JDC2176,D1_less_normal_work,0.0,,7,"CGR, no limit",22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,"CGR, no limit",14
+JMF3362,K2_colleague_machines,100.0,0.0,7,"CGR, no limit",14
+JOW0688,S3_strong_60,21.21212121212121,44.0,7,"CGR, no limit",33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,"CGR, no limit",36
+KCW3064,U2_mail_forwarding,0.0,,7,"CGR, no limit",28
+KEH0665,U1_cloud_upload,4.545454545454546,48.0,7,"CGR, no limit",22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,"CGR, no limit",29
+LLB3769,K2_colleague_machines,100.0,0.0,7,"CGR, no limit",20
+LMB3241,S3_strong_60,10.526315789473685,36.0,7,"CGR, no limit",19
+LRS1168,U1_cloud_upload,3.7037037037037037,64.0,7,"CGR, no limit",27
+MEA3886,S2_strong_20,4.166666666666667,10.0,7,"CGR, no limit",24
+MSR2202,S4_strong_60_hold,0.0,,7,"CGR, no limit",42
+MWB0710,K1_leaver_removable,34.48275862068966,33.0,7,"CGR, no limit",29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,"CGR, no limit",22
+ODB1853,S4_strong_60_hold,62.5,0.0,7,"CGR, no limit",24
+PAM0505,D1_less_normal_work,0.0,,7,"CGR, no limit",29
+RHA3613,S3_strong_60,0.0,,7,"CGR, no limit",40
+RMD0792,U2_mail_forwarding,0.0,,7,"CGR, no limit",12
+SAV3457,U2_mail_forwarding,43.58974358974359,8.0,7,"CGR, no limit",39
+SGK1941,U2_mail_forwarding,24.137931034482758,0.0,7,"CGR, no limit",29
+SGW0112,S4_strong_60_hold,0.0,,7,"CGR, no limit",27
+SKG1731,S3_strong_60,0.0,,7,"CGR, no limit",36
+SMG1794,K1_leaver_removable,50.0,31.0,7,"CGR, no limit",22
+SMS1114,S3_strong_60,30.76923076923077,0.0,7,"CGR, no limit",13
+SRM3245,U1_cloud_upload,0.0,,7,"CGR, no limit",19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,"CGR, no limit",33
+TAE1559,D1_less_normal_work,25.0,3.0,7,"CGR, no limit",24
+UCM3537,D1_less_normal_work,100.0,0.0,7,"CGR, no limit",14
+UMM3017,S2_strong_20,100.0,0.0,7,"CGR, no limit",27
+WBL2852,K2_colleague_machines,90.47619047619048,0.0,7,"CGR, no limit",21
+WNC0858,K2_colleague_machines,100.0,0.0,7,"CGR, no limit",29
+WSH1130,K1_leaver_removable,37.142857142857146,36.0,7,"CGR, no limit",35
+YHB2355,D1_less_normal_work,24.0,12.0,7,"CGR, no limit",25
+AFH1757,S2_strong_20,0.0,,7,Size gate,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,Size gate,21
+AIC1071,U1_cloud_upload,0.0,,7,Size gate,27
+AJK0611,U1_cloud_upload,0.0,,7,Size gate,16
+AKS0298,U2_mail_forwarding,17.24137931034483,4.0,7,Size gate,29
+ALB1254,K1_leaver_removable,41.666666666666664,43.0,7,Size gate,24
+ALL0289,D1_less_normal_work,23.529411764705884,0.0,7,Size gate,34
+AWH2466,S2_strong_20,100.0,0.0,7,Size gate,18
+BAH1259,S3_strong_60,52.38095238095238,1.0,7,Size gate,21
+BAL2366,S4_strong_60_hold,0.0,,7,Size gate,23
+BCS2912,D1_less_normal_work,0.0,,7,Size gate,20
+BHD2088,D1_less_normal_work,55.55555555555556,0.0,7,Size gate,18
+BJR0774,U1_cloud_upload,0.0,,7,Size gate,34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,Size gate,21
+BWK0172,U1_cloud_upload,0.0,,7,Size gate,38
+CCM2207,S4_strong_60_hold,47.5,0.0,7,Size gate,40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,Size gate,29
+CHS2323,S3_strong_60,92.3076923076923,0.0,7,Size gate,13
+CHW2893,U2_mail_forwarding,40.0,4.0,7,Size gate,20
+CMM0764,S2_strong_20,20.689655172413794,0.0,7,Size gate,29
+CSC3074,S4_strong_60_hold,8.695652173913043,17.0,7,Size gate,23
+DDG1822,K2_colleague_machines,87.87878787878788,0.0,7,Size gate,33
+DFC2060,U1_cloud_upload,0.0,,7,Size gate,25
+DHM1476,S2_strong_20,0.0,,7,Size gate,34
+DPF3215,U2_mail_forwarding,51.724137931034484,1.0,7,Size gate,29
+DSJ1384,S4_strong_60_hold,24.137931034482758,40.0,7,Size gate,29
+DWC2994,K2_colleague_machines,81.81818181818181,0.0,7,Size gate,22
+DWF2268,U1_cloud_upload,11.764705882352942,15.0,7,Size gate,34
+ECB1341,U2_mail_forwarding,23.076923076923077,9.0,7,Size gate,26
+EPH2834,K2_colleague_machines,100.0,0.0,7,Size gate,12
+GMY3938,U1_cloud_upload,4.0,7.0,7,Size gate,25
+GRL2886,S3_strong_60,35.714285714285715,0.0,7,Size gate,42
+GVC1358,K1_leaver_removable,0.0,,7,Size gate,26
+HAP3000,U2_mail_forwarding,25.925925925925927,11.0,7,Size gate,27
+HKK2716,K2_colleague_machines,12.5,11.0,7,Size gate,24
+HLS2098,S4_strong_60_hold,86.95652173913044,0.0,7,Size gate,23
+HMS3795,K2_colleague_machines,100.0,0.0,7,Size gate,17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,Size gate,24
+JDC2176,D1_less_normal_work,0.0,,7,Size gate,22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,Size gate,14
+JMF3362,K2_colleague_machines,100.0,0.0,7,Size gate,14
+JOW0688,S3_strong_60,24.242424242424242,43.0,7,Size gate,33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,Size gate,36
+KCW3064,U2_mail_forwarding,0.0,,7,Size gate,28
+KEH0665,U1_cloud_upload,0.0,,7,Size gate,22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,Size gate,29
+LLB3769,K2_colleague_machines,100.0,0.0,7,Size gate,20
+LMB3241,S3_strong_60,21.05263157894737,35.0,7,Size gate,19
+LRS1168,U1_cloud_upload,3.7037037037037037,64.0,7,Size gate,27
+MEA3886,S2_strong_20,0.0,,7,Size gate,24
+MSR2202,S4_strong_60_hold,0.0,,7,Size gate,42
+MWB0710,K1_leaver_removable,37.93103448275862,26.0,7,Size gate,29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,Size gate,22
+ODB1853,S4_strong_60_hold,100.0,0.0,7,Size gate,24
+PAM0505,D1_less_normal_work,0.0,,7,Size gate,29
+RHA3613,S3_strong_60,0.0,,7,Size gate,40
+RMD0792,U2_mail_forwarding,0.0,,7,Size gate,12
+SAV3457,U2_mail_forwarding,38.46153846153846,8.0,7,Size gate,39
+SGK1941,U2_mail_forwarding,20.689655172413794,8.0,7,Size gate,29
+SGW0112,S4_strong_60_hold,0.0,,7,Size gate,27
+SKG1731,S3_strong_60,0.0,,7,Size gate,36
+SMG1794,K1_leaver_removable,50.0,31.0,7,Size gate,22
+SMS1114,S3_strong_60,92.3076923076923,0.0,7,Size gate,13
+SRM3245,U1_cloud_upload,0.0,,7,Size gate,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,Size gate,33
+TAE1559,D1_less_normal_work,16.666666666666668,3.0,7,Size gate,24
+UCM3537,D1_less_normal_work,100.0,0.0,7,Size gate,14
+UMM3017,S2_strong_20,100.0,0.0,7,Size gate,27
+WBL2852,K2_colleague_machines,90.47619047619048,0.0,7,Size gate,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,Size gate,29
+WSH1130,K1_leaver_removable,37.142857142857146,36.0,7,Size gate,35
+YHB2355,D1_less_normal_work,20.0,12.0,7,Size gate,25
+AFH1757,S2_strong_20,0.0,,7,"CGR, adaptive SD",14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,"CGR, adaptive SD",21
+AIC1071,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",27
+AJK0611,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",16
+AKS0298,U2_mail_forwarding,13.793103448275861,5.0,7,"CGR, adaptive SD",29
+ALB1254,K1_leaver_removable,41.666666666666664,43.0,7,"CGR, adaptive SD",24
+ALL0289,D1_less_normal_work,17.647058823529413,0.0,7,"CGR, adaptive SD",34
+AWH2466,S2_strong_20,94.44444444444444,0.0,7,"CGR, adaptive SD",18
+BAH1259,S3_strong_60,42.857142857142854,1.0,7,"CGR, adaptive SD",21
+BAL2366,S4_strong_60_hold,0.0,,7,"CGR, adaptive SD",23
+BCS2912,D1_less_normal_work,0.0,,7,"CGR, adaptive SD",20
+BHD2088,D1_less_normal_work,88.88888888888889,0.0,7,"CGR, adaptive SD",18
+BJR0774,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,"CGR, adaptive SD",21
+BWK0172,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",38
+CCM2207,S4_strong_60_hold,47.5,0.0,7,"CGR, adaptive SD",40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,"CGR, adaptive SD",29
+CHS2323,S3_strong_60,92.3076923076923,0.0,7,"CGR, adaptive SD",13
+CHW2893,U2_mail_forwarding,45.0,4.0,7,"CGR, adaptive SD",20
+CMM0764,S2_strong_20,20.689655172413794,0.0,7,"CGR, adaptive SD",29
+CSC3074,S4_strong_60_hold,0.0,,7,"CGR, adaptive SD",23
+DDG1822,K2_colleague_machines,84.84848484848484,0.0,7,"CGR, adaptive SD",33
+DFC2060,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",25
+DHM1476,S2_strong_20,0.0,,7,"CGR, adaptive SD",34
+DPF3215,U2_mail_forwarding,55.172413793103445,1.0,7,"CGR, adaptive SD",29
+DSJ1384,S4_strong_60_hold,27.586206896551722,27.0,7,"CGR, adaptive SD",29
+DWC2994,K2_colleague_machines,81.81818181818181,0.0,7,"CGR, adaptive SD",22
+DWF2268,U1_cloud_upload,8.823529411764707,15.0,7,"CGR, adaptive SD",34
+ECB1341,U2_mail_forwarding,23.076923076923077,9.0,7,"CGR, adaptive SD",26
+EPH2834,K2_colleague_machines,100.0,0.0,7,"CGR, adaptive SD",12
+GMY3938,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",25
+GRL2886,S3_strong_60,30.952380952380953,6.0,7,"CGR, adaptive SD",42
+GVC1358,K1_leaver_removable,0.0,,7,"CGR, adaptive SD",26
+HAP3000,U2_mail_forwarding,25.925925925925927,11.0,7,"CGR, adaptive SD",27
+HKK2716,K2_colleague_machines,12.5,11.0,7,"CGR, adaptive SD",24
+HLS2098,S4_strong_60_hold,91.30434782608695,0.0,7,"CGR, adaptive SD",23
+HMS3795,K2_colleague_machines,100.0,0.0,7,"CGR, adaptive SD",17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,"CGR, adaptive SD",24
+JDC2176,D1_less_normal_work,0.0,,7,"CGR, adaptive SD",22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,"CGR, adaptive SD",14
+JMF3362,K2_colleague_machines,100.0,0.0,7,"CGR, adaptive SD",14
+JOW0688,S3_strong_60,21.21212121212121,44.0,7,"CGR, adaptive SD",33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,"CGR, adaptive SD",36
+KCW3064,U2_mail_forwarding,0.0,,7,"CGR, adaptive SD",28
+KEH0665,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,"CGR, adaptive SD",29
+LLB3769,K2_colleague_machines,100.0,0.0,7,"CGR, adaptive SD",20
+LMB3241,S3_strong_60,15.789473684210526,35.0,7,"CGR, adaptive SD",19
+LRS1168,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",27
+MEA3886,S2_strong_20,0.0,,7,"CGR, adaptive SD",24
+MSR2202,S4_strong_60_hold,0.0,,7,"CGR, adaptive SD",42
+MWB0710,K1_leaver_removable,34.48275862068966,33.0,7,"CGR, adaptive SD",29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,"CGR, adaptive SD",22
+ODB1853,S4_strong_60_hold,95.83333333333333,0.0,7,"CGR, adaptive SD",24
+PAM0505,D1_less_normal_work,0.0,,7,"CGR, adaptive SD",29
+RHA3613,S3_strong_60,0.0,,7,"CGR, adaptive SD",40
+RMD0792,U2_mail_forwarding,0.0,,7,"CGR, adaptive SD",12
+SAV3457,U2_mail_forwarding,43.58974358974359,8.0,7,"CGR, adaptive SD",39
+SGK1941,U2_mail_forwarding,20.689655172413794,8.0,7,"CGR, adaptive SD",29
+SGW0112,S4_strong_60_hold,0.0,,7,"CGR, adaptive SD",27
+SKG1731,S3_strong_60,0.0,,7,"CGR, adaptive SD",36
+SMG1794,K1_leaver_removable,50.0,31.0,7,"CGR, adaptive SD",22
+SMS1114,S3_strong_60,84.61538461538461,0.0,7,"CGR, adaptive SD",13
+SRM3245,U1_cloud_upload,0.0,,7,"CGR, adaptive SD",19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,"CGR, adaptive SD",33
+TAE1559,D1_less_normal_work,20.833333333333332,3.0,7,"CGR, adaptive SD",24
+UCM3537,D1_less_normal_work,100.0,0.0,7,"CGR, adaptive SD",14
+UMM3017,S2_strong_20,100.0,0.0,7,"CGR, adaptive SD",27
+WBL2852,K2_colleague_machines,90.47619047619048,0.0,7,"CGR, adaptive SD",21
+WNC0858,K2_colleague_machines,100.0,0.0,7,"CGR, adaptive SD",29
+WSH1130,K1_leaver_removable,37.142857142857146,36.0,7,"CGR, adaptive SD",35
+YHB2355,D1_less_normal_work,12.0,12.0,7,"CGR, adaptive SD",25
+AFH1757,S2_strong_20,0.0,,7,"MA 0.1, fixed SD",14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,"MA 0.1, fixed SD",21
+AIC1071,U1_cloud_upload,3.7037037037037037,49.0,7,"MA 0.1, fixed SD",27
+AJK0611,U1_cloud_upload,0.0,,7,"MA 0.1, fixed SD",16
+AKS0298,U2_mail_forwarding,20.689655172413794,1.0,7,"MA 0.1, fixed SD",29
+ALB1254,K1_leaver_removable,37.5,43.0,7,"MA 0.1, fixed SD",24
+ALL0289,D1_less_normal_work,14.705882352941176,0.0,7,"MA 0.1, fixed SD",34
+AWH2466,S2_strong_20,83.33333333333333,0.0,7,"MA 0.1, fixed SD",18
+BAH1259,S3_strong_60,42.857142857142854,1.0,7,"MA 0.1, fixed SD",21
+BAL2366,S4_strong_60_hold,0.0,,7,"MA 0.1, fixed SD",23
+BCS2912,D1_less_normal_work,0.0,,7,"MA 0.1, fixed SD",20
+BHD2088,D1_less_normal_work,61.111111111111114,0.0,7,"MA 0.1, fixed SD",18
+BJR0774,U1_cloud_upload,0.0,,7,"MA 0.1, fixed SD",34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,"MA 0.1, fixed SD",21
+BWK0172,U1_cloud_upload,0.0,,7,"MA 0.1, fixed SD",38
+CCM2207,S4_strong_60_hold,47.5,0.0,7,"MA 0.1, fixed SD",40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,"MA 0.1, fixed SD",29
+CHS2323,S3_strong_60,76.92307692307692,0.0,7,"MA 0.1, fixed SD",13
+CHW2893,U2_mail_forwarding,30.0,1.0,7,"MA 0.1, fixed SD",20
+CMM0764,S2_strong_20,24.137931034482758,0.0,7,"MA 0.1, fixed SD",29
+CSC3074,S4_strong_60_hold,13.043478260869565,3.0,7,"MA 0.1, fixed SD",23
+DDG1822,K2_colleague_machines,78.78787878787878,0.0,7,"MA 0.1, fixed SD",33
+DFC2060,U1_cloud_upload,4.0,14.0,7,"MA 0.1, fixed SD",25
+DHM1476,S2_strong_20,0.0,,7,"MA 0.1, fixed SD",34
+DPF3215,U2_mail_forwarding,27.586206896551722,1.0,7,"MA 0.1, fixed SD",29
+DSJ1384,S4_strong_60_hold,24.137931034482758,40.0,7,"MA 0.1, fixed SD",29
+DWC2994,K2_colleague_machines,68.18181818181819,0.0,7,"MA 0.1, fixed SD",22
+DWF2268,U1_cloud_upload,14.705882352941176,15.0,7,"MA 0.1, fixed SD",34
+ECB1341,U2_mail_forwarding,30.76923076923077,3.0,7,"MA 0.1, fixed SD",26
+EPH2834,K2_colleague_machines,83.33333333333333,0.0,7,"MA 0.1, fixed SD",12
+GMY3938,U1_cloud_upload,4.0,7.0,7,"MA 0.1, fixed SD",25
+GRL2886,S3_strong_60,19.047619047619047,0.0,7,"MA 0.1, fixed SD",42
+GVC1358,K1_leaver_removable,0.0,,7,"MA 0.1, fixed SD",26
+HAP3000,U2_mail_forwarding,18.51851851851852,0.0,7,"MA 0.1, fixed SD",27
+HKK2716,K2_colleague_machines,20.833333333333332,11.0,7,"MA 0.1, fixed SD",24
+HLS2098,S4_strong_60_hold,60.869565217391305,15.0,7,"MA 0.1, fixed SD",23
+HMS3795,K2_colleague_machines,94.11764705882354,0.0,7,"MA 0.1, fixed SD",17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,"MA 0.1, fixed SD",24
+JDC2176,D1_less_normal_work,0.0,,7,"MA 0.1, fixed SD",22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,"MA 0.1, fixed SD",14
+JMF3362,K2_colleague_machines,100.0,0.0,7,"MA 0.1, fixed SD",14
+JOW0688,S3_strong_60,27.272727272727273,0.0,7,"MA 0.1, fixed SD",33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,"MA 0.1, fixed SD",36
+KCW3064,U2_mail_forwarding,0.0,,7,"MA 0.1, fixed SD",28
+KEH0665,U1_cloud_upload,0.0,,7,"MA 0.1, fixed SD",22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,"MA 0.1, fixed SD",29
+LLB3769,K2_colleague_machines,95.0,0.0,7,"MA 0.1, fixed SD",20
+LMB3241,S3_strong_60,15.789473684210526,35.0,7,"MA 0.1, fixed SD",19
+LRS1168,U1_cloud_upload,3.7037037037037037,64.0,7,"MA 0.1, fixed SD",27
+MEA3886,S2_strong_20,0.0,,7,"MA 0.1, fixed SD",24
+MSR2202,S4_strong_60_hold,0.0,,7,"MA 0.1, fixed SD",42
+MWB0710,K1_leaver_removable,37.93103448275862,26.0,7,"MA 0.1, fixed SD",29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,"MA 0.1, fixed SD",22
+ODB1853,S4_strong_60_hold,91.66666666666667,0.0,7,"MA 0.1, fixed SD",24
+PAM0505,D1_less_normal_work,0.0,,7,"MA 0.1, fixed SD",29
+RHA3613,S3_strong_60,0.0,,7,"MA 0.1, fixed SD",40
+RMD0792,U2_mail_forwarding,0.0,,7,"MA 0.1, fixed SD",12
+SAV3457,U2_mail_forwarding,23.076923076923077,8.0,7,"MA 0.1, fixed SD",39
+SGK1941,U2_mail_forwarding,24.137931034482758,0.0,7,"MA 0.1, fixed SD",29
+SGW0112,S4_strong_60_hold,0.0,,7,"MA 0.1, fixed SD",27
+SKG1731,S3_strong_60,0.0,,7,"MA 0.1, fixed SD",36
+SMG1794,K1_leaver_removable,50.0,31.0,7,"MA 0.1, fixed SD",22
+SMS1114,S3_strong_60,53.84615384615385,18.0,7,"MA 0.1, fixed SD",13
+SRM3245,U1_cloud_upload,0.0,,7,"MA 0.1, fixed SD",19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,"MA 0.1, fixed SD",33
+TAE1559,D1_less_normal_work,16.666666666666668,3.0,7,"MA 0.1, fixed SD",24
+UCM3537,D1_less_normal_work,100.0,0.0,7,"MA 0.1, fixed SD",14
+UMM3017,S2_strong_20,92.5925925925926,0.0,7,"MA 0.1, fixed SD",27
+WBL2852,K2_colleague_machines,80.95238095238095,0.0,7,"MA 0.1, fixed SD",21
+WNC0858,K2_colleague_machines,100.0,0.0,7,"MA 0.1, fixed SD",29
+WSH1130,K1_leaver_removable,37.142857142857146,36.0,7,"MA 0.1, fixed SD",35
+YHB2355,D1_less_normal_work,16.0,12.0,7,"MA 0.1, fixed SD",25
+AFH1757,S2_strong_20,0.0,,7,MA 0.1,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,MA 0.1,21
+AIC1071,U1_cloud_upload,3.7037037037037037,49.0,7,MA 0.1,27
+AJK0611,U1_cloud_upload,0.0,,7,MA 0.1,16
+AKS0298,U2_mail_forwarding,3.4482758620689653,0.0,7,MA 0.1,29
+ALB1254,K1_leaver_removable,20.833333333333332,43.0,7,MA 0.1,24
+ALL0289,D1_less_normal_work,2.9411764705882355,0.0,7,MA 0.1,34
+AWH2466,S2_strong_20,83.33333333333333,0.0,7,MA 0.1,18
+BAH1259,S3_strong_60,4.761904761904762,39.0,7,MA 0.1,21
+BAL2366,S4_strong_60_hold,8.695652173913043,20.0,7,MA 0.1,23
+BCS2912,D1_less_normal_work,0.0,,7,MA 0.1,20
+BHD2088,D1_less_normal_work,61.111111111111114,0.0,7,MA 0.1,18
+BJR0774,U1_cloud_upload,0.0,,7,MA 0.1,34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,MA 0.1,21
+BWK0172,U1_cloud_upload,5.2631578947368425,5.0,7,MA 0.1,38
+CCM2207,S4_strong_60_hold,22.5,0.0,7,MA 0.1,40
+CHH3583,K1_leaver_removable,55.172413793103445,21.0,7,MA 0.1,29
+CHS2323,S3_strong_60,23.076923076923077,33.0,7,MA 0.1,13
+CHW2893,U2_mail_forwarding,5.0,14.0,7,MA 0.1,20
+CMM0764,S2_strong_20,24.137931034482758,0.0,7,MA 0.1,29
+CSC3074,S4_strong_60_hold,0.0,,7,MA 0.1,23
+DDG1822,K2_colleague_machines,60.60606060606061,0.0,7,MA 0.1,33
+DFC2060,U1_cloud_upload,4.0,14.0,7,MA 0.1,25
+DHM1476,S2_strong_20,2.9411764705882355,30.0,7,MA 0.1,34
+DPF3215,U2_mail_forwarding,13.793103448275861,1.0,7,MA 0.1,29
+DSJ1384,S4_strong_60_hold,37.93103448275862,0.0,7,MA 0.1,29
+DWC2994,K2_colleague_machines,31.818181818181817,0.0,7,MA 0.1,22
+DWF2268,U1_cloud_upload,5.882352941176471,28.0,7,MA 0.1,34
+ECB1341,U2_mail_forwarding,3.8461538461538463,3.0,7,MA 0.1,26
+EPH2834,K2_colleague_machines,58.333333333333336,0.0,7,MA 0.1,12
+GMY3938,U1_cloud_upload,4.0,7.0,7,MA 0.1,25
+GRL2886,S3_strong_60,2.380952380952381,0.0,7,MA 0.1,42
+GVC1358,K1_leaver_removable,0.0,,7,MA 0.1,26
+HAP3000,U2_mail_forwarding,0.0,,7,MA 0.1,27
+HKK2716,K2_colleague_machines,20.833333333333332,11.0,7,MA 0.1,24
+HLS2098,S4_strong_60_hold,34.78260869565217,21.0,7,MA 0.1,23
+HMS3795,K2_colleague_machines,88.23529411764706,0.0,7,MA 0.1,17
+HSS3959,K1_leaver_removable,20.833333333333332,31.0,7,MA 0.1,24
+JDC2176,D1_less_normal_work,0.0,,7,MA 0.1,22
+JJF1325,S2_strong_20,42.857142857142854,27.0,7,MA 0.1,14
+JMF3362,K2_colleague_machines,100.0,0.0,7,MA 0.1,14
+JOW0688,S3_strong_60,27.272727272727273,0.0,7,MA 0.1,33
+KAV2926,K1_leaver_removable,30.555555555555557,38.0,7,MA 0.1,36
+KCW3064,U2_mail_forwarding,0.0,,7,MA 0.1,28
+KEH0665,U1_cloud_upload,0.0,,7,MA 0.1,22
+LAF2213,U2_mail_forwarding,6.896551724137931,54.0,7,MA 0.1,29
+LLB3769,K2_colleague_machines,90.0,0.0,7,MA 0.1,20
+LMB3241,S3_strong_60,10.526315789473685,36.0,7,MA 0.1,19
+LRS1168,U1_cloud_upload,3.7037037037037037,64.0,7,MA 0.1,27
+MEA3886,S2_strong_20,0.0,,7,MA 0.1,24
+MSR2202,S4_strong_60_hold,0.0,,7,MA 0.1,42
+MWB0710,K1_leaver_removable,34.48275862068966,26.0,7,MA 0.1,29
+NSC3036,K1_leaver_removable,18.181818181818183,38.0,7,MA 0.1,22
+ODB1853,S4_strong_60_hold,95.83333333333333,0.0,7,MA 0.1,24
+PAM0505,D1_less_normal_work,0.0,,7,MA 0.1,29
+RHA3613,S3_strong_60,0.0,,7,MA 0.1,40
+RMD0792,U2_mail_forwarding,0.0,,7,MA 0.1,12
+SAV3457,U2_mail_forwarding,2.5641025641025643,9.0,7,MA 0.1,39
+SGK1941,U2_mail_forwarding,3.4482758620689653,0.0,7,MA 0.1,29
+SGW0112,S4_strong_60_hold,0.0,,7,MA 0.1,27
+SKG1731,S3_strong_60,0.0,,7,MA 0.1,36
+SMG1794,K1_leaver_removable,45.45454545454545,31.0,7,MA 0.1,22
+SMS1114,S3_strong_60,30.76923076923077,22.0,7,MA 0.1,13
+SRM3245,U1_cloud_upload,0.0,,7,MA 0.1,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,MA 0.1,33
+TAE1559,D1_less_normal_work,0.0,,7,MA 0.1,24
+UCM3537,D1_less_normal_work,100.0,0.0,7,MA 0.1,14
+UMM3017,S2_strong_20,85.18518518518519,0.0,7,MA 0.1,27
+WBL2852,K2_colleague_machines,66.66666666666667,0.0,7,MA 0.1,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,MA 0.1,29
+WSH1130,K1_leaver_removable,11.428571428571429,36.0,7,MA 0.1,35
+YHB2355,D1_less_normal_work,8.0,12.0,7,MA 0.1,25
+AFH1757,S2_strong_20,0.0,,7,"MA 0.02, fixed SD",14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,"MA 0.02, fixed SD",21
+AIC1071,U1_cloud_upload,3.7037037037037037,49.0,7,"MA 0.02, fixed SD",27
+AJK0611,U1_cloud_upload,0.0,,7,"MA 0.02, fixed SD",16
+AKS0298,U2_mail_forwarding,20.689655172413794,1.0,7,"MA 0.02, fixed SD",29
+ALB1254,K1_leaver_removable,41.666666666666664,43.0,7,"MA 0.02, fixed SD",24
+ALL0289,D1_less_normal_work,23.529411764705884,0.0,7,"MA 0.02, fixed SD",34
+AWH2466,S2_strong_20,83.33333333333333,0.0,7,"MA 0.02, fixed SD",18
+BAH1259,S3_strong_60,57.142857142857146,1.0,7,"MA 0.02, fixed SD",21
+BAL2366,S4_strong_60_hold,0.0,,7,"MA 0.02, fixed SD",23
+BCS2912,D1_less_normal_work,0.0,,7,"MA 0.02, fixed SD",20
+BHD2088,D1_less_normal_work,61.111111111111114,0.0,7,"MA 0.02, fixed SD",18
+BJR0774,U1_cloud_upload,0.0,,7,"MA 0.02, fixed SD",34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,"MA 0.02, fixed SD",21
+BWK0172,U1_cloud_upload,0.0,,7,"MA 0.02, fixed SD",38
+CCM2207,S4_strong_60_hold,45.0,0.0,7,"MA 0.02, fixed SD",40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,"MA 0.02, fixed SD",29
+CHS2323,S3_strong_60,61.53846153846154,0.0,7,"MA 0.02, fixed SD",13
+CHW2893,U2_mail_forwarding,40.0,4.0,7,"MA 0.02, fixed SD",20
+CMM0764,S2_strong_20,20.689655172413794,0.0,7,"MA 0.02, fixed SD",29
+CSC3074,S4_strong_60_hold,13.043478260869565,3.0,7,"MA 0.02, fixed SD",23
+DDG1822,K2_colleague_machines,87.87878787878788,0.0,7,"MA 0.02, fixed SD",33
+DFC2060,U1_cloud_upload,0.0,,7,"MA 0.02, fixed SD",25
+DHM1476,S2_strong_20,0.0,,7,"MA 0.02, fixed SD",34
+DPF3215,U2_mail_forwarding,44.827586206896555,1.0,7,"MA 0.02, fixed SD",29
+DSJ1384,S4_strong_60_hold,24.137931034482758,40.0,7,"MA 0.02, fixed SD",29
+DWC2994,K2_colleague_machines,81.81818181818181,0.0,7,"MA 0.02, fixed SD",22
+DWF2268,U1_cloud_upload,8.823529411764707,15.0,7,"MA 0.02, fixed SD",34
+ECB1341,U2_mail_forwarding,30.76923076923077,9.0,7,"MA 0.02, fixed SD",26
+EPH2834,K2_colleague_machines,91.66666666666667,0.0,7,"MA 0.02, fixed SD",12
+GMY3938,U1_cloud_upload,4.0,7.0,7,"MA 0.02, fixed SD",25
+GRL2886,S3_strong_60,30.952380952380953,0.0,7,"MA 0.02, fixed SD",42
+GVC1358,K1_leaver_removable,0.0,,7,"MA 0.02, fixed SD",26
+HAP3000,U2_mail_forwarding,33.333333333333336,1.0,7,"MA 0.02, fixed SD",27
+HKK2716,K2_colleague_machines,12.5,11.0,7,"MA 0.02, fixed SD",24
+HLS2098,S4_strong_60_hold,52.17391304347826,15.0,7,"MA 0.02, fixed SD",23
+HMS3795,K2_colleague_machines,100.0,0.0,7,"MA 0.02, fixed SD",17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,"MA 0.02, fixed SD",24
+JDC2176,D1_less_normal_work,0.0,,7,"MA 0.02, fixed SD",22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,"MA 0.02, fixed SD",14
+JMF3362,K2_colleague_machines,100.0,0.0,7,"MA 0.02, fixed SD",14
+JOW0688,S3_strong_60,21.21212121212121,44.0,7,"MA 0.02, fixed SD",33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,"MA 0.02, fixed SD",36
+KCW3064,U2_mail_forwarding,0.0,,7,"MA 0.02, fixed SD",28
+KEH0665,U1_cloud_upload,0.0,,7,"MA 0.02, fixed SD",22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,"MA 0.02, fixed SD",29
+LLB3769,K2_colleague_machines,100.0,0.0,7,"MA 0.02, fixed SD",20
+LMB3241,S3_strong_60,15.789473684210526,35.0,7,"MA 0.02, fixed SD",19
+LRS1168,U1_cloud_upload,3.7037037037037037,64.0,7,"MA 0.02, fixed SD",27
+MEA3886,S2_strong_20,4.166666666666667,10.0,7,"MA 0.02, fixed SD",24
+MSR2202,S4_strong_60_hold,0.0,,7,"MA 0.02, fixed SD",42
+MWB0710,K1_leaver_removable,37.93103448275862,26.0,7,"MA 0.02, fixed SD",29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,"MA 0.02, fixed SD",22
+ODB1853,S4_strong_60_hold,83.33333333333333,0.0,7,"MA 0.02, fixed SD",24
+PAM0505,D1_less_normal_work,0.0,,7,"MA 0.02, fixed SD",29
+RHA3613,S3_strong_60,0.0,,7,"MA 0.02, fixed SD",40
+RMD0792,U2_mail_forwarding,0.0,,7,"MA 0.02, fixed SD",12
+SAV3457,U2_mail_forwarding,38.46153846153846,8.0,7,"MA 0.02, fixed SD",39
+SGK1941,U2_mail_forwarding,24.137931034482758,0.0,7,"MA 0.02, fixed SD",29
+SGW0112,S4_strong_60_hold,0.0,,7,"MA 0.02, fixed SD",27
+SKG1731,S3_strong_60,0.0,,7,"MA 0.02, fixed SD",36
+SMG1794,K1_leaver_removable,50.0,31.0,7,"MA 0.02, fixed SD",22
+SMS1114,S3_strong_60,38.46153846153846,0.0,7,"MA 0.02, fixed SD",13
+SRM3245,U1_cloud_upload,0.0,,7,"MA 0.02, fixed SD",19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,"MA 0.02, fixed SD",33
+TAE1559,D1_less_normal_work,25.0,3.0,7,"MA 0.02, fixed SD",24
+UCM3537,D1_less_normal_work,100.0,0.0,7,"MA 0.02, fixed SD",14
+UMM3017,S2_strong_20,96.29629629629629,0.0,7,"MA 0.02, fixed SD",27
+WBL2852,K2_colleague_machines,90.47619047619048,0.0,7,"MA 0.02, fixed SD",21
+WNC0858,K2_colleague_machines,100.0,0.0,7,"MA 0.02, fixed SD",29
+WSH1130,K1_leaver_removable,37.142857142857146,36.0,7,"MA 0.02, fixed SD",35
+YHB2355,D1_less_normal_work,24.0,12.0,7,"MA 0.02, fixed SD",25
+AFH1757,S2_strong_20,0.0,,7,MA 0.02,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,MA 0.02,21
+AIC1071,U1_cloud_upload,3.7037037037037037,49.0,7,MA 0.02,27
+AJK0611,U1_cloud_upload,6.25,28.0,7,MA 0.02,16
+AKS0298,U2_mail_forwarding,17.24137931034483,0.0,7,MA 0.02,29
+ALB1254,K1_leaver_removable,37.5,43.0,7,MA 0.02,24
+ALL0289,D1_less_normal_work,5.882352941176471,0.0,7,MA 0.02,34
+AWH2466,S2_strong_20,83.33333333333333,0.0,7,MA 0.02,18
+BAH1259,S3_strong_60,23.80952380952381,1.0,7,MA 0.02,21
+BAL2366,S4_strong_60_hold,8.695652173913043,20.0,7,MA 0.02,23
+BCS2912,D1_less_normal_work,0.0,,7,MA 0.02,20
+BHD2088,D1_less_normal_work,72.22222222222223,0.0,7,MA 0.02,18
+BJR0774,U1_cloud_upload,0.0,,7,MA 0.02,34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,MA 0.02,21
+BWK0172,U1_cloud_upload,0.0,,7,MA 0.02,38
+CCM2207,S4_strong_60_hold,15.0,0.0,7,MA 0.02,40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,MA 0.02,29
+CHS2323,S3_strong_60,23.076923076923077,33.0,7,MA 0.02,13
+CHW2893,U2_mail_forwarding,20.0,1.0,7,MA 0.02,20
+CMM0764,S2_strong_20,24.137931034482758,0.0,7,MA 0.02,29
+CSC3074,S4_strong_60_hold,4.3478260869565215,3.0,7,MA 0.02,23
+DDG1822,K2_colleague_machines,84.84848484848484,0.0,7,MA 0.02,33
+DFC2060,U1_cloud_upload,4.0,14.0,7,MA 0.02,25
+DHM1476,S2_strong_20,2.9411764705882355,30.0,7,MA 0.02,34
+DPF3215,U2_mail_forwarding,24.137931034482758,1.0,7,MA 0.02,29
+DSJ1384,S4_strong_60_hold,34.48275862068966,1.0,7,MA 0.02,29
+DWC2994,K2_colleague_machines,72.72727272727273,0.0,7,MA 0.02,22
+DWF2268,U1_cloud_upload,5.882352941176471,28.0,7,MA 0.02,34
+ECB1341,U2_mail_forwarding,0.0,,7,MA 0.02,26
+EPH2834,K2_colleague_machines,91.66666666666667,0.0,7,MA 0.02,12
+GMY3938,U1_cloud_upload,4.0,7.0,7,MA 0.02,25
+GRL2886,S3_strong_60,14.285714285714286,0.0,7,MA 0.02,42
+GVC1358,K1_leaver_removable,0.0,,7,MA 0.02,26
+HAP3000,U2_mail_forwarding,7.407407407407407,0.0,7,MA 0.02,27
+HKK2716,K2_colleague_machines,20.833333333333332,11.0,7,MA 0.02,24
+HLS2098,S4_strong_60_hold,30.434782608695652,26.0,7,MA 0.02,23
+HMS3795,K2_colleague_machines,100.0,0.0,7,MA 0.02,17
+HSS3959,K1_leaver_removable,25.0,31.0,7,MA 0.02,24
+JDC2176,D1_less_normal_work,0.0,,7,MA 0.02,22
+JJF1325,S2_strong_20,35.714285714285715,27.0,7,MA 0.02,14
+JMF3362,K2_colleague_machines,100.0,0.0,7,MA 0.02,14
+JOW0688,S3_strong_60,24.242424242424242,0.0,7,MA 0.02,33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,MA 0.02,36
+KCW3064,U2_mail_forwarding,0.0,,7,MA 0.02,28
+KEH0665,U1_cloud_upload,4.545454545454546,48.0,7,MA 0.02,22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,MA 0.02,29
+LLB3769,K2_colleague_machines,100.0,0.0,7,MA 0.02,20
+LMB3241,S3_strong_60,10.526315789473685,36.0,7,MA 0.02,19
+LRS1168,U1_cloud_upload,3.7037037037037037,64.0,7,MA 0.02,27
+MEA3886,S2_strong_20,0.0,,7,MA 0.02,24
+MSR2202,S4_strong_60_hold,0.0,,7,MA 0.02,42
+MWB0710,K1_leaver_removable,37.93103448275862,26.0,7,MA 0.02,29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,MA 0.02,22
+ODB1853,S4_strong_60_hold,91.66666666666667,0.0,7,MA 0.02,24
+PAM0505,D1_less_normal_work,0.0,,7,MA 0.02,29
+RHA3613,S3_strong_60,0.0,,7,MA 0.02,40
+RMD0792,U2_mail_forwarding,0.0,,7,MA 0.02,12
+SAV3457,U2_mail_forwarding,20.512820512820515,8.0,7,MA 0.02,39
+SGK1941,U2_mail_forwarding,6.896551724137931,0.0,7,MA 0.02,29
+SGW0112,S4_strong_60_hold,0.0,,7,MA 0.02,27
+SKG1731,S3_strong_60,0.0,,7,MA 0.02,36
+SMG1794,K1_leaver_removable,50.0,31.0,7,MA 0.02,22
+SMS1114,S3_strong_60,30.76923076923077,0.0,7,MA 0.02,13
+SRM3245,U1_cloud_upload,0.0,,7,MA 0.02,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,MA 0.02,33
+TAE1559,D1_less_normal_work,25.0,1.0,7,MA 0.02,24
+UCM3537,D1_less_normal_work,100.0,0.0,7,MA 0.02,14
+UMM3017,S2_strong_20,92.5925925925926,0.0,7,MA 0.02,27
+WBL2852,K2_colleague_machines,90.47619047619048,0.0,7,MA 0.02,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,MA 0.02,29
+WSH1130,K1_leaver_removable,20.0,36.0,7,MA 0.02,35
+YHB2355,D1_less_normal_work,24.0,8.0,7,MA 0.02,25
+AFH1757,S2_strong_20,0.0,,7,Earlier gate,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,Earlier gate,21
+AIC1071,U1_cloud_upload,0.0,,7,Earlier gate,27
+AJK0611,U1_cloud_upload,0.0,,7,Earlier gate,16
+AKS0298,U2_mail_forwarding,0.0,,7,Earlier gate,29
+ALB1254,K1_leaver_removable,33.333333333333336,43.0,7,Earlier gate,24
+ALL0289,D1_less_normal_work,0.0,,7,Earlier gate,34
+AWH2466,S2_strong_20,83.33333333333333,0.0,7,Earlier gate,18
+BAH1259,S3_strong_60,4.761904761904762,39.0,7,Earlier gate,21
+BAL2366,S4_strong_60_hold,13.043478260869565,13.0,7,Earlier gate,23
+BCS2912,D1_less_normal_work,0.0,,7,Earlier gate,20
+BHD2088,D1_less_normal_work,66.66666666666667,0.0,7,Earlier gate,18
+BJR0774,U1_cloud_upload,0.0,,7,Earlier gate,34
+BOR2387,K2_colleague_machines,90.47619047619048,8.0,7,Earlier gate,21
+BWK0172,U1_cloud_upload,0.0,,7,Earlier gate,38
+CCM2207,S4_strong_60_hold,45.0,0.0,7,Earlier gate,40
+CHH3583,K1_leaver_removable,62.06896551724138,22.0,7,Earlier gate,29
+CHS2323,S3_strong_60,23.076923076923077,33.0,7,Earlier gate,13
+CHW2893,U2_mail_forwarding,15.0,8.0,7,Earlier gate,20
+CMM0764,S2_strong_20,17.24137931034483,0.0,7,Earlier gate,29
+CSC3074,S4_strong_60_hold,0.0,,7,Earlier gate,23
+DDG1822,K2_colleague_machines,54.54545454545455,0.0,7,Earlier gate,33
+DFC2060,U1_cloud_upload,0.0,,7,Earlier gate,25
+DHM1476,S2_strong_20,0.0,,7,Earlier gate,34
+DPF3215,U2_mail_forwarding,13.793103448275861,11.0,7,Earlier gate,29
+DSJ1384,S4_strong_60_hold,20.689655172413794,40.0,7,Earlier gate,29
+DWC2994,K2_colleague_machines,31.818181818181817,0.0,7,Earlier gate,22
+DWF2268,U1_cloud_upload,5.882352941176471,28.0,7,Earlier gate,34
+ECB1341,U2_mail_forwarding,0.0,,7,Earlier gate,26
+EPH2834,K2_colleague_machines,50.0,0.0,7,Earlier gate,12
+GMY3938,U1_cloud_upload,0.0,,7,Earlier gate,25
+GRL2886,S3_strong_60,2.380952380952381,26.0,7,Earlier gate,42
+GVC1358,K1_leaver_removable,0.0,,7,Earlier gate,26
+HAP3000,U2_mail_forwarding,0.0,,7,Earlier gate,27
+HKK2716,K2_colleague_machines,37.5,11.0,7,Earlier gate,24
+HLS2098,S4_strong_60_hold,73.91304347826087,0.0,7,Earlier gate,23
+HMS3795,K2_colleague_machines,82.3529411764706,0.0,7,Earlier gate,17
+HSS3959,K1_leaver_removable,20.833333333333332,34.0,7,Earlier gate,24
+JDC2176,D1_less_normal_work,0.0,,7,Earlier gate,22
+JJF1325,S2_strong_20,57.142857142857146,27.0,7,Earlier gate,14
+JMF3362,K2_colleague_machines,100.0,0.0,7,Earlier gate,14
+JOW0688,S3_strong_60,21.21212121212121,44.0,7,Earlier gate,33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,Earlier gate,36
+KCW3064,U2_mail_forwarding,0.0,,7,Earlier gate,28
+KEH0665,U1_cloud_upload,0.0,,7,Earlier gate,22
+LAF2213,U2_mail_forwarding,13.793103448275861,34.0,7,Earlier gate,29
+LLB3769,K2_colleague_machines,85.0,0.0,7,Earlier gate,20
+LMB3241,S3_strong_60,10.526315789473685,36.0,7,Earlier gate,19
+LRS1168,U1_cloud_upload,0.0,,7,Earlier gate,27
+MEA3886,S2_strong_20,0.0,,7,Earlier gate,24
+MSR2202,S4_strong_60_hold,0.0,,7,Earlier gate,42
+MWB0710,K1_leaver_removable,34.48275862068966,26.0,7,Earlier gate,29
+NSC3036,K1_leaver_removable,36.36363636363637,38.0,7,Earlier gate,22
+ODB1853,S4_strong_60_hold,95.83333333333333,0.0,7,Earlier gate,24
+PAM0505,D1_less_normal_work,0.0,,7,Earlier gate,29
+RHA3613,S3_strong_60,0.0,,7,Earlier gate,40
+RMD0792,U2_mail_forwarding,0.0,,7,Earlier gate,12
+SAV3457,U2_mail_forwarding,20.512820512820515,9.0,7,Earlier gate,39
+SGK1941,U2_mail_forwarding,0.0,,7,Earlier gate,29
+SGW0112,S4_strong_60_hold,0.0,,7,Earlier gate,27
+SKG1731,S3_strong_60,0.0,,7,Earlier gate,36
+SMG1794,K1_leaver_removable,50.0,31.0,7,Earlier gate,22
+SMS1114,S3_strong_60,53.84615384615385,0.0,7,Earlier gate,13
+SRM3245,U1_cloud_upload,0.0,,7,Earlier gate,19
+SWE1349,K1_leaver_removable,27.272727272727273,40.0,7,Earlier gate,33
+TAE1559,D1_less_normal_work,4.166666666666667,44.0,7,Earlier gate,24
+UCM3537,D1_less_normal_work,92.85714285714286,1.0,7,Earlier gate,14
+UMM3017,S2_strong_20,92.5925925925926,0.0,7,Earlier gate,27
+WBL2852,K2_colleague_machines,42.857142857142854,23.0,7,Earlier gate,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,Earlier gate,29
+WSH1130,K1_leaver_removable,28.571428571428573,36.0,7,Earlier gate,35
+YHB2355,D1_less_normal_work,52.0,8.0,7,Earlier gate,25
+AFH1757,S2_strong_20,0.0,,7,Frozen,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,Frozen,21
+AIC1071,U1_cloud_upload,0.0,,7,Frozen,27
+AJK0611,U1_cloud_upload,0.0,,7,Frozen,16
+AKS0298,U2_mail_forwarding,6.896551724137931,5.0,7,Frozen,29
+ALB1254,K1_leaver_removable,41.666666666666664,43.0,7,Frozen,24
+ALL0289,D1_less_normal_work,17.647058823529413,0.0,7,Frozen,34
+AWH2466,S2_strong_20,100.0,0.0,7,Frozen,18
+BAH1259,S3_strong_60,52.38095238095238,1.0,7,Frozen,21
+BAL2366,S4_strong_60_hold,0.0,,7,Frozen,23
+BCS2912,D1_less_normal_work,0.0,,7,Frozen,20
+BHD2088,D1_less_normal_work,55.55555555555556,0.0,7,Frozen,18
+BJR0774,U1_cloud_upload,0.0,,7,Frozen,34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,Frozen,21
+BWK0172,U1_cloud_upload,0.0,,7,Frozen,38
+CCM2207,S4_strong_60_hold,47.5,0.0,7,Frozen,40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,Frozen,29
+CHS2323,S3_strong_60,92.3076923076923,0.0,7,Frozen,13
+CHW2893,U2_mail_forwarding,40.0,4.0,7,Frozen,20
+CMM0764,S2_strong_20,17.24137931034483,0.0,7,Frozen,29
+CSC3074,S4_strong_60_hold,0.0,,7,Frozen,23
+DDG1822,K2_colleague_machines,84.84848484848484,0.0,7,Frozen,33
+DFC2060,U1_cloud_upload,0.0,,7,Frozen,25
+DHM1476,S2_strong_20,0.0,,7,Frozen,34
+DPF3215,U2_mail_forwarding,51.724137931034484,1.0,7,Frozen,29
+DSJ1384,S4_strong_60_hold,24.137931034482758,40.0,7,Frozen,29
+DWC2994,K2_colleague_machines,81.81818181818181,0.0,7,Frozen,22
+DWF2268,U1_cloud_upload,8.823529411764707,15.0,7,Frozen,34
+ECB1341,U2_mail_forwarding,23.076923076923077,9.0,7,Frozen,26
+EPH2834,K2_colleague_machines,100.0,0.0,7,Frozen,12
+GMY3938,U1_cloud_upload,4.0,7.0,7,Frozen,25
+GRL2886,S3_strong_60,35.714285714285715,0.0,7,Frozen,42
+GVC1358,K1_leaver_removable,0.0,,7,Frozen,26
+HAP3000,U2_mail_forwarding,25.925925925925927,11.0,7,Frozen,27
+HKK2716,K2_colleague_machines,12.5,11.0,7,Frozen,24
+HLS2098,S4_strong_60_hold,86.95652173913044,0.0,7,Frozen,23
+HMS3795,K2_colleague_machines,100.0,0.0,7,Frozen,17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,Frozen,24
+JDC2176,D1_less_normal_work,0.0,,7,Frozen,22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,Frozen,14
+JMF3362,K2_colleague_machines,100.0,0.0,7,Frozen,14
+JOW0688,S3_strong_60,24.242424242424242,43.0,7,Frozen,33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,Frozen,36
+KCW3064,U2_mail_forwarding,0.0,,7,Frozen,28
+KEH0665,U1_cloud_upload,4.545454545454546,48.0,7,Frozen,22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,Frozen,29
+LLB3769,K2_colleague_machines,100.0,0.0,7,Frozen,20
+LMB3241,S3_strong_60,21.05263157894737,35.0,7,Frozen,19
+LRS1168,U1_cloud_upload,0.0,,7,Frozen,27
+MEA3886,S2_strong_20,0.0,,7,Frozen,24
+MSR2202,S4_strong_60_hold,0.0,,7,Frozen,42
+MWB0710,K1_leaver_removable,34.48275862068966,33.0,7,Frozen,29
+NSC3036,K1_leaver_removable,40.90909090909091,38.0,7,Frozen,22
+ODB1853,S4_strong_60_hold,100.0,0.0,7,Frozen,24
+PAM0505,D1_less_normal_work,0.0,,7,Frozen,29
+RHA3613,S3_strong_60,0.0,,7,Frozen,40
+RMD0792,U2_mail_forwarding,0.0,,7,Frozen,12
+SAV3457,U2_mail_forwarding,43.58974358974359,8.0,7,Frozen,39
+SGK1941,U2_mail_forwarding,17.24137931034483,8.0,7,Frozen,29
+SGW0112,S4_strong_60_hold,0.0,,7,Frozen,27
+SKG1731,S3_strong_60,0.0,,7,Frozen,36
+SMG1794,K1_leaver_removable,50.0,31.0,7,Frozen,22
+SMS1114,S3_strong_60,100.0,0.0,7,Frozen,13
+SRM3245,U1_cloud_upload,0.0,,7,Frozen,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,Frozen,33
+TAE1559,D1_less_normal_work,16.666666666666668,3.0,7,Frozen,24
+UCM3537,D1_less_normal_work,100.0,0.0,7,Frozen,14
+UMM3017,S2_strong_20,100.0,0.0,7,Frozen,27
+WBL2852,K2_colleague_machines,90.47619047619048,0.0,7,Frozen,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,Frozen,29
+WSH1130,K1_leaver_removable,37.142857142857146,36.0,7,Frozen,35
+YHB2355,D1_less_normal_work,4.0,12.0,7,Frozen,25
+AFH1757,S2_strong_20,0.0,,7,ADWIN,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,ADWIN,21
+AIC1071,U1_cloud_upload,3.7037037037037037,49.0,7,ADWIN,27
+AJK0611,U1_cloud_upload,0.0,,7,ADWIN,16
+AKS0298,U2_mail_forwarding,24.137931034482758,1.0,7,ADWIN,29
+ALB1254,K1_leaver_removable,41.666666666666664,43.0,7,ADWIN,24
+ALL0289,D1_less_normal_work,29.41176470588235,0.0,7,ADWIN,34
+AWH2466,S2_strong_20,83.33333333333333,0.0,7,ADWIN,18
+BAH1259,S3_strong_60,57.142857142857146,1.0,7,ADWIN,21
+BAL2366,S4_strong_60_hold,0.0,,7,ADWIN,23
+BCS2912,D1_less_normal_work,0.0,,7,ADWIN,20
+BHD2088,D1_less_normal_work,83.33333333333333,0.0,7,ADWIN,18
+BJR0774,U1_cloud_upload,0.0,,7,ADWIN,34
+BOR2387,K2_colleague_machines,95.23809523809524,2.0,7,ADWIN,21
+BWK0172,U1_cloud_upload,0.0,,7,ADWIN,38
+CCM2207,S4_strong_60_hold,47.5,0.0,7,ADWIN,40
+CHH3583,K1_leaver_removable,65.51724137931035,21.0,7,ADWIN,29
+CHS2323,S3_strong_60,23.076923076923077,33.0,7,ADWIN,13
+CHW2893,U2_mail_forwarding,40.0,4.0,7,ADWIN,20
+CMM0764,S2_strong_20,20.689655172413794,0.0,7,ADWIN,29
+CSC3074,S4_strong_60_hold,21.73913043478261,3.0,7,ADWIN,23
+DDG1822,K2_colleague_machines,90.9090909090909,0.0,7,ADWIN,33
+DFC2060,U1_cloud_upload,0.0,,7,ADWIN,25
+DHM1476,S2_strong_20,0.0,,7,ADWIN,34
+DPF3215,U2_mail_forwarding,48.275862068965516,1.0,7,ADWIN,29
+DSJ1384,S4_strong_60_hold,17.24137931034483,40.0,7,ADWIN,29
+DWC2994,K2_colleague_machines,77.27272727272727,0.0,7,ADWIN,22
+DWF2268,U1_cloud_upload,14.705882352941176,15.0,7,ADWIN,34
+ECB1341,U2_mail_forwarding,34.61538461538461,9.0,7,ADWIN,26
+EPH2834,K2_colleague_machines,100.0,0.0,7,ADWIN,12
+GMY3938,U1_cloud_upload,4.0,7.0,7,ADWIN,25
+GRL2886,S3_strong_60,23.80952380952381,0.0,7,ADWIN,42
+GVC1358,K1_leaver_removable,0.0,,7,ADWIN,26
+HAP3000,U2_mail_forwarding,40.74074074074074,1.0,7,ADWIN,27
+HKK2716,K2_colleague_machines,20.833333333333332,11.0,7,ADWIN,24
+HLS2098,S4_strong_60_hold,47.82608695652174,26.0,7,ADWIN,23
+HMS3795,K2_colleague_machines,100.0,0.0,7,ADWIN,17
+HSS3959,K1_leaver_removable,29.166666666666668,31.0,7,ADWIN,24
+JDC2176,D1_less_normal_work,0.0,,7,ADWIN,22
+JJF1325,S2_strong_20,64.28571428571429,27.0,7,ADWIN,14
+JMF3362,K2_colleague_machines,100.0,0.0,7,ADWIN,14
+JOW0688,S3_strong_60,27.272727272727273,9.0,7,ADWIN,33
+KAV2926,K1_leaver_removable,33.333333333333336,38.0,7,ADWIN,36
+KCW3064,U2_mail_forwarding,0.0,,7,ADWIN,28
+KEH0665,U1_cloud_upload,4.545454545454546,48.0,7,ADWIN,22
+LAF2213,U2_mail_forwarding,10.344827586206897,48.0,7,ADWIN,29
+LLB3769,K2_colleague_machines,100.0,0.0,7,ADWIN,20
+LMB3241,S3_strong_60,10.526315789473685,36.0,7,ADWIN,19
+LRS1168,U1_cloud_upload,3.7037037037037037,64.0,7,ADWIN,27
+MEA3886,S2_strong_20,4.166666666666667,10.0,7,ADWIN,24
+MSR2202,S4_strong_60_hold,0.0,,7,ADWIN,42
+MWB0710,K1_leaver_removable,37.93103448275862,26.0,7,ADWIN,29
+NSC3036,K1_leaver_removable,36.36363636363637,38.0,7,ADWIN,22
+ODB1853,S4_strong_60_hold,87.5,0.0,7,ADWIN,24
+PAM0505,D1_less_normal_work,0.0,,7,ADWIN,29
+RHA3613,S3_strong_60,0.0,,7,ADWIN,40
+RMD0792,U2_mail_forwarding,0.0,,7,ADWIN,12
+SAV3457,U2_mail_forwarding,43.58974358974359,8.0,7,ADWIN,39
+SGK1941,U2_mail_forwarding,24.137931034482758,0.0,7,ADWIN,29
+SGW0112,S4_strong_60_hold,0.0,,7,ADWIN,27
+SKG1731,S3_strong_60,0.0,,7,ADWIN,36
+SMG1794,K1_leaver_removable,50.0,31.0,7,ADWIN,22
+SMS1114,S3_strong_60,30.76923076923077,22.0,7,ADWIN,13
+SRM3245,U1_cloud_upload,0.0,,7,ADWIN,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,ADWIN,33
+TAE1559,D1_less_normal_work,29.166666666666668,1.0,7,ADWIN,24
+UCM3537,D1_less_normal_work,100.0,0.0,7,ADWIN,14
+UMM3017,S2_strong_20,92.5925925925926,0.0,7,ADWIN,27
+WBL2852,K2_colleague_machines,95.23809523809524,0.0,7,ADWIN,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,ADWIN,29
+WSH1130,K1_leaver_removable,28.571428571428573,36.0,7,ADWIN,35
+YHB2355,D1_less_normal_work,40.0,12.0,7,ADWIN,25
+AFH1757,S2_strong_20,0.0,,7,No reference,14
+AGS0063,S2_strong_20,57.142857142857146,36.0,7,No reference,21
+AIC1071,U1_cloud_upload,0.0,,7,No reference,27
+AJK0611,U1_cloud_upload,0.0,,7,No reference,16
+AKS0298,U2_mail_forwarding,0.0,,7,No reference,29
+ALB1254,K1_leaver_removable,25.0,49.0,7,No reference,24
+ALL0289,D1_less_normal_work,0.0,,7,No reference,34
+AWH2466,S2_strong_20,100.0,0.0,7,No reference,18
+BAH1259,S3_strong_60,4.761904761904762,39.0,7,No reference,21
+BAL2366,S4_strong_60_hold,0.0,,7,No reference,23
+BCS2912,D1_less_normal_work,0.0,,7,No reference,20
+BHD2088,D1_less_normal_work,83.33333333333333,10.0,7,No reference,18
+BJR0774,U1_cloud_upload,0.0,,7,No reference,34
+BOR2387,K2_colleague_machines,90.47619047619048,8.0,7,No reference,21
+BWK0172,U1_cloud_upload,0.0,,7,No reference,38
+CCM2207,S4_strong_60_hold,35.0,0.0,7,No reference,40
+CHH3583,K1_leaver_removable,48.275862068965516,22.0,7,No reference,29
+CHS2323,S3_strong_60,92.3076923076923,0.0,7,No reference,13
+CHW2893,U2_mail_forwarding,15.0,14.0,7,No reference,20
+CMM0764,S2_strong_20,27.586206896551722,0.0,7,No reference,29
+CSC3074,S4_strong_60_hold,0.0,,7,No reference,23
+DDG1822,K2_colleague_machines,72.72727272727273,0.0,7,No reference,33
+DFC2060,U1_cloud_upload,0.0,,7,No reference,25
+DHM1476,S2_strong_20,2.9411764705882355,41.0,7,No reference,34
+DPF3215,U2_mail_forwarding,17.24137931034483,11.0,7,No reference,29
+DSJ1384,S4_strong_60_hold,24.137931034482758,0.0,7,No reference,29
+DWC2994,K2_colleague_machines,50.0,0.0,7,No reference,22
+DWF2268,U1_cloud_upload,14.705882352941176,28.0,7,No reference,34
+ECB1341,U2_mail_forwarding,0.0,,7,No reference,26
+EPH2834,K2_colleague_machines,83.33333333333333,0.0,7,No reference,12
+GMY3938,U1_cloud_upload,0.0,,7,No reference,25
+GRL2886,S3_strong_60,4.761904761904762,26.0,7,No reference,42
+GVC1358,K1_leaver_removable,0.0,,7,No reference,26
+HAP3000,U2_mail_forwarding,0.0,,7,No reference,27
+HKK2716,K2_colleague_machines,25.0,11.0,7,No reference,24
+HLS2098,S4_strong_60_hold,82.6086956521739,0.0,7,No reference,23
+HMS3795,K2_colleague_machines,100.0,0.0,7,No reference,17
+HSS3959,K1_leaver_removable,8.333333333333334,35.0,7,No reference,24
+JDC2176,D1_less_normal_work,0.0,,7,No reference,22
+JJF1325,S2_strong_20,57.142857142857146,27.0,7,No reference,14
+JMF3362,K2_colleague_machines,100.0,0.0,7,No reference,14
+JOW0688,S3_strong_60,33.333333333333336,0.0,7,No reference,33
+KAV2926,K1_leaver_removable,25.0,38.0,7,No reference,36
+KCW3064,U2_mail_forwarding,0.0,,7,No reference,28
+KEH0665,U1_cloud_upload,0.0,,7,No reference,22
+LAF2213,U2_mail_forwarding,6.896551724137931,54.0,7,No reference,29
+LLB3769,K2_colleague_machines,95.0,0.0,7,No reference,20
+LMB3241,S3_strong_60,15.789473684210526,7.0,7,No reference,19
+LRS1168,U1_cloud_upload,0.0,,7,No reference,27
+MEA3886,S2_strong_20,0.0,,7,No reference,24
+MSR2202,S4_strong_60_hold,0.0,,7,No reference,42
+MWB0710,K1_leaver_removable,31.03448275862069,33.0,7,No reference,29
+NSC3036,K1_leaver_removable,27.272727272727273,38.0,7,No reference,22
+ODB1853,S4_strong_60_hold,100.0,0.0,7,No reference,24
+PAM0505,D1_less_normal_work,6.896551724137931,30.0,7,No reference,29
+RHA3613,S3_strong_60,0.0,,7,No reference,40
+RMD0792,U2_mail_forwarding,0.0,,7,No reference,12
+SAV3457,U2_mail_forwarding,15.384615384615385,24.0,7,No reference,39
+SGK1941,U2_mail_forwarding,0.0,,7,No reference,29
+SGW0112,S4_strong_60_hold,0.0,,7,No reference,27
+SKG1731,S3_strong_60,0.0,,7,No reference,36
+SMG1794,K1_leaver_removable,45.45454545454545,31.0,7,No reference,22
+SMS1114,S3_strong_60,100.0,0.0,7,No reference,13
+SRM3245,U1_cloud_upload,0.0,,7,No reference,19
+SWE1349,K1_leaver_removable,30.303030303030305,21.0,7,No reference,33
+TAE1559,D1_less_normal_work,4.166666666666667,44.0,7,No reference,24
+UCM3537,D1_less_normal_work,100.0,0.0,7,No reference,14
+UMM3017,S2_strong_20,100.0,0.0,7,No reference,27
+WBL2852,K2_colleague_machines,76.19047619047619,0.0,7,No reference,21
+WNC0858,K2_colleague_machines,100.0,0.0,7,No reference,29
+WSH1130,K1_leaver_removable,17.142857142857142,4.0,7,No reference,35
+YHB2355,D1_less_normal_work,8.0,8.0,7,No reference,25

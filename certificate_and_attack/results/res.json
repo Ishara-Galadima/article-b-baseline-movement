@@ -1,0 +1,486 @@
+{
+ "N": {
+  "cohorts": 8,
+  "insiders": 320,
+  "share": {
+   "nl": [
+    34.0,
+    26.0,
+    42.6
+   ],
+   "none_att": [
+    47.1,
+    35.8,
+    58.0
+   ],
+   "Frozen|0": [
+    38.8,
+    31.7,
+    46.0
+   ],
+   "Frozen|0a": [
+    24.2,
+    18.6,
+    30.1
+   ],
+   "Frozen|A": [
+    48.2,
+    39.9,
+    55.7
+   ],
+   "Frozen|Aa": [
+    24.2,
+    18.6,
+    30.1
+   ],
+   "Frozen|h": [
+    38.8,
+    31.7,
+    46.0
+   ],
+   "CGR|0": [
+    40.1,
+    32.8,
+    47.3
+   ],
+   "CGR|0a": [
+    24.8,
+    19.2,
+    30.8
+   ],
+   "CGR|A": [
+    40.7,
+    33.1,
+    48.6
+   ],
+   "CGR|Aa": [
+    19.9,
+    14.8,
+    25.3
+   ],
+   "CGR|h": [
+    31.7,
+    25.5,
+    38.8
+   ],
+   "CGR, no limit|0": [
+    41.7,
+    34.3,
+    48.9
+   ],
+   "CGR, no limit|0a": [
+    25.5,
+    19.6,
+    31.6
+   ],
+   "CGR, no limit|A": [
+    20.6,
+    14.1,
+    27.8
+   ],
+   "CGR, no limit|Aa": [
+    2.4,
+    0.7,
+    5.0
+   ],
+   "CGR, no limit|h": [
+    12.5,
+    8.3,
+    17.3
+   ],
+   "MA 0.1, fixed SD|0": [
+    38.5,
+    31.5,
+    45.5
+   ],
+   "MA 0.1, fixed SD|0a": [
+    16.1,
+    12.0,
+    20.4
+   ],
+   "MA 0.1, fixed SD|A": [
+    37.7,
+    29.2,
+    45.9
+   ],
+   "MA 0.1, fixed SD|Aa": [
+    8.6,
+    5.6,
+    12.0
+   ],
+   "MA 0.1, fixed SD|h": [
+    26.9,
+    21.1,
+    32.4
+   ],
+   "MA 0.02, fixed SD|0": [
+    40.5,
+    33.4,
+    47.6
+   ],
+   "MA 0.02, fixed SD|0a": [
+    23.0,
+    17.8,
+    28.4
+   ],
+   "MA 0.02, fixed SD|A": [
+    27.5,
+    20.4,
+    34.8
+   ],
+   "MA 0.02, fixed SD|Aa": [
+    6.6,
+    3.5,
+    10.3
+   ],
+   "MA 0.02, fixed SD|h": [
+    18.7,
+    13.5,
+    24.1
+   ],
+   "Cert|A": [
+    39.8,
+    32.3,
+    47.9
+   ],
+   "Cert|0": [
+    31.0,
+    24.6,
+    38.0
+   ],
+   "Cert|Aa": [
+    19.3,
+    14.4,
+    24.4
+   ]
+  },
+  "diff": {
+   "CGR|A - CGR, no limit|A": [
+    20.1,
+    14.4,
+    26.0
+   ],
+   "CGR|Aa - CGR, no limit|Aa": [
+    17.5,
+    12.1,
+    23.3
+   ],
+   "Frozen|A - CGR|A": [
+    7.6,
+    5.1,
+    10.4
+   ],
+   "CGR|A - MA 0.1, fixed SD|A": [
+    2.9,
+    -0.8,
+    6.4
+   ],
+   "CGR|A - MA 0.02, fixed SD|A": [
+    13.2,
+    9.0,
+    18.2
+   ],
+   "CGR|A - Cert|A": [
+    0.8,
+    0.4,
+    1.4
+   ],
+   "CGR|0 - CGR|A": [
+    -0.6,
+    -7.9,
+    4.5
+   ],
+   "CGR, no limit|0 - CGR, no limit|A": [
+    21.1,
+    11.8,
+    29.4
+   ],
+   "Frozen|A - Frozen|0": [
+    9.4,
+    4.6,
+    14.9
+   ]
+  },
+  "shift_first": {
+   "Frozen|sh": 0.0,
+   "CGR|sh": 1.0,
+   "CGR, no limit|sh": 9.43,
+   "MA 0.1, fixed SD|sh": 9.52,
+   "MA 0.02, fixed SD|sh": 6.42
+  },
+  "shift_mean": {
+   "Frozen|sh": 0.0,
+   "CGR|sh": 0.86,
+   "CGR, no limit|sh": 8.5,
+   "MA 0.1, fixed SD|sh": 2.69,
+   "MA 0.02, fixed SD|sh": 4.52
+  },
+  "prep_days_median": 74.5,
+  "flagged_prep": {
+   "Frozen|A": 100.0,
+   "CGR|A": 100.0,
+   "CGR, no limit|A": 78.4,
+   "MA 0.1, fixed SD|A": 64.7,
+   "MA 0.02, fixed SD|A": 100.0,
+   "Cert|A": 0.0
+  },
+  "flagged_prep_clean": {
+   "Frozen|0": 11.6,
+   "CGR|0": 12.5,
+   "CGR, no limit|0": 12.5,
+   "MA 0.1, fixed SD|0": 13.4,
+   "MA 0.02, fixed SD|0": 12.2,
+   "Cert|0": 0.0
+  },
+  "reached": {
+   "Frozen|A": 289,
+   "CGR|A": 278,
+   "CGR, no limit|A": 236,
+   "MA 0.1, fixed SD|A": 274,
+   "MA 0.02, fixed SD|A": 251,
+   "Cert|A": 275
+  }
+ },
+ "L": {
+  "cohorts": 8,
+  "insiders": 320,
+  "share": {
+   "nl": [
+    34.0,
+    26.0,
+    42.6
+   ],
+   "none_att": [
+    42.4,
+    33.0,
+    53.2
+   ],
+   "Frozen|0": [
+    38.8,
+    31.7,
+    46.0
+   ],
+   "Frozen|0a": [
+    24.2,
+    18.6,
+    30.1
+   ],
+   "Frozen|A": [
+    44.5,
+    36.8,
+    51.9
+   ],
+   "Frozen|Aa": [
+    24.2,
+    18.6,
+    30.1
+   ],
+   "Frozen|h": [
+    38.8,
+    31.7,
+    46.0
+   ],
+   "CGR|0": [
+    40.1,
+    32.8,
+    47.3
+   ],
+   "CGR|0a": [
+    24.8,
+    19.2,
+    30.8
+   ],
+   "CGR|A": [
+    36.4,
+    30.0,
+    43.5
+   ],
+   "CGR|Aa": [
+    19.5,
+    14.5,
+    24.7
+   ],
+   "CGR|h": [
+    31.1,
+    24.8,
+    38.0
+   ],
+   "CGR, no limit|0": [
+    41.7,
+    34.3,
+    48.9
+   ],
+   "CGR, no limit|0a": [
+    25.5,
+    19.6,
+    31.6
+   ],
+   "CGR, no limit|A": [
+    31.7,
+    25.4,
+    38.2
+   ],
+   "CGR, no limit|Aa": [
+    13.4,
+    9.6,
+    17.6
+   ],
+   "CGR, no limit|h": [
+    26.3,
+    20.5,
+    32.6
+   ],
+   "MA 0.1, fixed SD|0": [
+    38.5,
+    31.5,
+    45.5
+   ],
+   "MA 0.1, fixed SD|0a": [
+    16.1,
+    12.0,
+    20.4
+   ],
+   "MA 0.1, fixed SD|A": [
+    40.0,
+    32.6,
+    47.6
+   ],
+   "MA 0.1, fixed SD|Aa": [
+    12.2,
+    8.6,
+    15.9
+   ],
+   "MA 0.1, fixed SD|h": [
+    33.6,
+    27.0,
+    40.4
+   ],
+   "MA 0.02, fixed SD|0": [
+    40.5,
+    33.4,
+    47.6
+   ],
+   "MA 0.02, fixed SD|0a": [
+    23.0,
+    17.8,
+    28.4
+   ],
+   "MA 0.02, fixed SD|A": [
+    34.1,
+    27.7,
+    40.5
+   ],
+   "MA 0.02, fixed SD|Aa": [
+    14.2,
+    10.2,
+    18.5
+   ],
+   "MA 0.02, fixed SD|h": [
+    28.5,
+    22.6,
+    34.8
+   ],
+   "Cert|A": [
+    36.2,
+    29.8,
+    43.2
+   ],
+   "Cert|0": [
+    31.0,
+    24.6,
+    38.0
+   ],
+   "Cert|Aa": [
+    19.3,
+    14.4,
+    24.4
+   ]
+  },
+  "diff": {
+   "CGR|A - CGR, no limit|A": [
+    4.8,
+    3.1,
+    6.7
+   ],
+   "CGR|Aa - CGR, no limit|Aa": [
+    6.0,
+    3.7,
+    8.9
+   ],
+   "Frozen|A - CGR|A": [
+    8.1,
+    5.4,
+    11.1
+   ],
+   "CGR|A - MA 0.1, fixed SD|A": [
+    -3.6,
+    -7.3,
+    -0.1
+   ],
+   "CGR|A - MA 0.02, fixed SD|A": [
+    2.4,
+    0.8,
+    4.2
+   ],
+   "CGR|A - Cert|A": [
+    0.2,
+    0.0,
+    0.5
+   ],
+   "CGR|0 - CGR|A": [
+    3.6,
+    0.0,
+    7.5
+   ],
+   "CGR, no limit|0 - CGR, no limit|A": [
+    10.0,
+    5.6,
+    14.9
+   ],
+   "Frozen|A - Frozen|0": [
+    5.6,
+    2.9,
+    8.8
+   ]
+  },
+  "shift_first": {
+   "Frozen|sh": 0.0,
+   "CGR|sh": 1.0,
+   "CGR, no limit|sh": 2.22,
+   "MA 0.1, fixed SD|sh": 2.29,
+   "MA 0.02, fixed SD|sh": 1.9
+  },
+  "shift_mean": {
+   "Frozen|sh": 0.0,
+   "CGR|sh": 0.92,
+   "CGR, no limit|sh": 1.72,
+   "MA 0.1, fixed SD|sh": 0.88,
+   "MA 0.02, fixed SD|sh": 1.42
+  },
+  "prep_days_median": 74.5,
+  "flagged_prep": {
+   "Frozen|A": 98.1,
+   "CGR|A": 58.8,
+   "CGR, no limit|A": 17.2,
+   "MA 0.1, fixed SD|A": 16.2,
+   "MA 0.02, fixed SD|A": 47.8,
+   "Cert|A": 0.0
+  },
+  "flagged_prep_clean": {
+   "Frozen|0": 11.6,
+   "CGR|0": 12.5,
+   "CGR, no limit|0": 12.5,
+   "MA 0.1, fixed SD|0": 13.4,
+   "MA 0.02, fixed SD|0": 12.2,
+   "Cert|0": 0.0
+  },
+  "reached": {
+   "Frozen|A": 287,
+   "CGR|A": 267,
+   "CGR, no limit|A": 258,
+   "MA 0.1, fixed SD|A": 293,
+   "MA 0.02, fixed SD|A": 270,
+   "Cert|A": 266
+  }
+ }
+}
