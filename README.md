@@ -1,4 +1,4 @@
-# Data and code for "How far can a patient insider move the baseline? Bounding slow poisoning of adaptive user behavior references"
+# Data and code for "CGR: A consistency-gated reference with certified limits on slow poisoning for insider threat detection"
 
 - `development/`: the rules for choosing an update rule, with their dated changes.
 - `test1/`: protocol, locks, code, run log and results of the first locked test (set 1).
