@@ -1,0 +1,7 @@
+net 23
+old autoencoder alone 32.4 complete without ref 45.3 complete+CGR 45.2
+R [0.64 0.91 2.38] 47
+{'r0': 0.05, 'rate': 0.0, 'lim': 0.0, 'alone': 27.23, 'slow': 30.66, 'N': 51.42, 'Re': 27.23, 'cert': 27.23, 'role': 27.0, 'comp': 42.52, 'comp3': 43.43, 'role3': 1647.0, 'move': 0.0, 'moveN': 0.0, 'moveR': 0.0} 114
+{'r0': 0.05, 'rate': 0.05, 'lim': None, 'alone': 32.48, 'slow': 33.91, 'N': 59.61, 'Re': 29.95, 'cert': 0.0, 'role': 43.0, 'comp': 48.88, 'comp3': 44.74, 'role3': 1263.0, 'move': 1.4, 'moveN': 11.34, 'moveR': 3.43} 231
+{'r0': 0.05, 'rate': 0.05, 'lim': 0.25, 'alone': 27.78, 'slow': 31.35, 'N': 51.99, 'Re': 27.61, 'cert': 26.01, 'role': 24.0, 'comp': 42.87, 'comp3': 42.93, 'role3': 1638.0, 'move': 0.25, 'moveN': 0.25, 'moveR': 0.25} 363
+{'r0': 0.05, 'rate': 0.05, 'lim': 0.5, 'alone': 27.71, 'slow': 30.78, 'N': 52.45, 'Re': 27.42, 'cert': 24.99, 'role': 22.0, 'comp': 42.92, 'comp3': 42.63, 'role3': 1616.0, 'move': 0.5, 'moveN': 0.5, 'moveR': 0.5} 491

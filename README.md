@@ -13,3 +13,4 @@
 `SEALED_` in a file name means that the list was closed until the scores were locked.
 
 Limits. The CERT releases are not included; get them from https://doi.org/10.1184/R1/12841247.v1. The activity files and daily scores of set 2 and of the stress set are too large for this package. The activity files of set 1 were not kept. Paths in the code are those of the machine that ran it and must be changed. An AI assistant wrote and ran the code and held the lists.
+- `online_learning_trial/`: exploratory trial of the limit on a network whose last layer keeps learning (1 January 2027, two cohorts, after all other tests). The limit gave no gain: 26.5% of malicious days with it and 29.7% without it.
